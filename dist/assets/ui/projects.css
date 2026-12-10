@@ -1,0 +1,54 @@
+/* KUMP project directory, designed for long titles and mixed currency/scope labels. */
+.kp .kp-tabs { display: flex; gap: 1.65rem; border-bottom: 1px solid #cddbd1; }
+.kp .kp-tabs a {
+  display: inline-flex; align-items: center; min-height: 3.75rem;
+  border-bottom: 3px solid transparent; color: #37594e;
+  font-size: 1.02rem; font-weight: 640; text-decoration: none;
+}
+.kp .kp-tabs a[aria-current="page"] { border-color: #116157; color: #102e2b; }
+.kp .kp-tabs a:hover { color: #85412f; }
+.kp .kp-body { padding: 1.6rem 0 clamp(4rem,8vw,7rem); }
+.kp .kp-jump { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; padding: .1rem 0 1.4rem; }
+.kp .kp-jump a { color: #22594c; text-underline-offset: .2em; font-size: .94rem; }
+.kp .kp-jump span { font-variant-numeric: tabular-nums; }
+.kp .kp-group { margin-block: 1.25rem 3rem; scroll-margin-top: 5.5rem; }
+.kp .kp-group > h2 { padding-bottom: .95rem; border-bottom: 1.5px solid #183e32; }
+.kp .kp-project {
+  display: grid; align-items: center;
+  grid-template-columns: minmax(0,1.75fr) minmax(12rem,.75fr);
+  gap: clamp(1.8rem,5vw,6rem);
+  padding: 1.35rem 0; border-bottom: 1px solid #d5ded7;
+}
+.kp .kp-project h3 { font-size: clamp(1.45rem,2.1vw,2.1rem); text-wrap: pretty; }
+.kp .kp-project h3 a, .kp .kp-table tbody a {
+  text-decoration: underline; text-decoration-color: #a0b7aa; text-underline-offset: .12em; color: #183f35;
+}
+.kp .kp-project h3 a:hover, .kp .kp-table tbody a:hover { color: #89482f; text-decoration-color: currentColor; }
+.kp .kp-project-copy > p { margin-top: .4rem; max-width: 69ch; line-height: 1.45; }
+.kp .kp-project-copy .kp-meta { margin-top: .55rem; color: #4c6558; font-size: .885rem; }
+.kp .kp-support { border-left: 2px solid #c4d5c6; padding: .15rem 0 .15rem 1rem; }
+.kp .kp-support dt { font-size: .81rem; color: #4b665a; font-weight: 650; }
+.kp .kp-support dd { font-size: 1rem; line-height: 1.5; color: #173e33; overflow-wrap: anywhere; }
+.kp .kp-table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+.kp .kp-table th, .kp .kp-table td { text-align: left; padding: 1rem .9rem 1rem 0; vertical-align: top; border-bottom: 1px solid #d5ded7; }
+.kp .kp-table th:last-child, .kp .kp-table td:last-child { padding-right: 0; }
+.kp .kp-table thead th { padding-block: .72rem; font-size: .87rem; background: #f2f5ee; color: #34584b; }
+.kp .kp-table thead th:first-child { padding-left: .4rem; }
+.kp .kp-table thead th:nth-child(1) { width: 37%; }
+.kp .kp-table thead th:nth-child(2) { width: 27%; }
+.kp .kp-table tbody th { font-weight: 630; }
+.kp .kp-table tbody a { overflow-wrap: anywhere; }
+.kp .kp-table small { display: block; margin-top: .25rem; font-weight: 400; font-size: .855rem; color: #4c6558; }
+.kp .kp-table td::before { content: none; }
+@media(max-width: 47rem) {
+  .kp .kp-project { grid-template-columns: 1fr; gap: .7rem; }
+  .kp .kp-support { padding-block: 0; }
+  .kp .kp-tabs a { min-height: 3.2rem; }
+  .kp .kp-table, .kp .kp-table tbody, .kp .kp-table tbody tr, .kp .kp-table tbody th, .kp .kp-table tbody td { display: block; }
+  .kp .kp-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .kp .kp-table tbody tr { padding: 1rem 0; border-bottom: 1px solid #d5ded7; }
+  .kp .kp-table tbody th, .kp .kp-table tbody td { border: none; padding: 0; }
+  .kp .kp-table tbody th { font-size: 1.055rem; }
+  .kp .kp-table tbody td { margin-top: .48rem; }
+  .kp .kp-table td::before { content: attr(data-label); display: block; font-size: .8rem; font-weight: 640; color: #516d60; }
+}

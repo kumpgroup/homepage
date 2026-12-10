@@ -1,0 +1,41 @@
+[
+  {
+    "id": "p073",
+    "title": "Quantifying polycrystallinity effects on skyrmion dynamics and device performance",
+    "authors": [
+      "Ahmet Bahadır Trabzon",
+      "Arash Mousavi Cheghabouri",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "Physical Chemistry Chemical Physics",
+    "subject": "Spintronics & magnonics",
+    "type": "Journal article",
+    "url": "https://doi.org/10.1039/D5CP01730K"
+  },
+  {
+    "id": "p084",
+    "title": "QuAHMET: Quantum anomalous Hall effect materials and devices for metrology",
+    "authors": [
+      "Luca Callegaro",
+      "Martina Marzano",
+      "Juan Medved",
+      "Charles Gould",
+      "Johannes Hoffmann",
+      "Nathaniel Huang",
+      "Nobu-Hisa Kaneko",
+      "Jan Kučera",
+      "Laurens W. Molenkamp",
+      "Mehmet Cengiz Onbaşlı",
+      "Ayşe Gökçe Özbay",
+      "Hansjörg Scherer",
+      "Susmit Kumar"
+    ],
+    "year": 2025,
+    "venue": "Measurement: Sensors",
+    "subject": "Quantum materials & thin films",
+    "type": "Journal article",
+    "url": "https://doi.org/10.1016/j.measen.2024.101437",
+    "conferenceUrl": "https://doi.org/10.1109/CPEM61406.2024.10645997"
+  }
+]

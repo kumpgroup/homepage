@@ -1,0 +1,373 @@
+#publication-explorer {
+  --pub-ink: #102f32;
+  --pub-teal: #145247;
+  --pub-soft: #eaf1eb;
+  --pub-line: #cbd4ca;
+  --pub-muted: #485d58;
+  --pub-rust: #954531;
+  --pub-serif: var(--serif, Georgia, 'Times New Roman', serif);
+  color: var(--pub-ink);
+  width: min(90%, 1280px);
+  margin-inline: auto;
+  padding-top: clamp(1.5rem, 3vw, 2.75rem);
+  padding-bottom: clamp(2.5rem, 7vw, 6rem);
+  font: inherit;
+}
+#publication-explorer, #publication-explorer * { box-sizing: border-box; }
+#publication-explorer [hidden] { display: none !important; }
+#publication-explorer .pub-with-js { display: none; }
+#publication-explorer.pub-ready .pub-with-js { display: inline-flex; }
+#publication-explorer.pub-ready .pub-without-js { display: none; }
+#publication-explorer button, #publication-explorer input, #publication-explorer select { font: inherit; }
+#publication-explorer button { cursor: pointer; }
+#publication-explorer :focus-visible { outline: .17rem solid var(--pub-rust); outline-offset: .19rem; }
+#publication-explorer a { color: inherit; }
+#publication-explorer button, #publication-explorer select, #publication-explorer a {
+  -webkit-tap-highlight-color: transparent;
+}
+#publication-explorer .pub-tools {
+  padding: 0 0 1.75rem;
+  border: 0;
+  margin: 0 0 2rem;
+  border-bottom: 1px solid var(--pub-line);
+}
+#publication-explorer.pub-ready .pub-tools { display: block; }
+#publication-explorer .pub-search-row {
+  display: grid;
+  grid-template-columns: minmax(14rem, 1fr) minmax(7.5rem, 10rem) minmax(9rem, 13rem);
+  gap: 1rem;
+}
+#publication-explorer .pub-search-row label { display: flex; flex-direction: column; gap: .45rem; }
+#publication-explorer .pub-search-row label > span {
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+#publication-explorer .pub-search-row input, #publication-explorer .pub-search-row select {
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #9caea4;
+  border-radius: .35rem;
+  background-color: #fff;
+  color: var(--pub-ink);
+  box-shadow: none;
+  padding: .65rem .8rem;
+  height: 3rem;
+  font-size: 1rem;
+}
+#publication-explorer .pub-search-row select {
+  appearance: none;
+  padding-right: 2.2rem;
+  background-image: linear-gradient(45deg, transparent 50%, var(--pub-muted) 50%),
+    linear-gradient(135deg, var(--pub-muted) 50%, transparent 50%);
+  background-position: calc(100% - 1rem) 52%, calc(100% - .72rem) 52%;
+  background-size: .28rem .28rem;
+  background-repeat: no-repeat;
+}
+#publication-explorer .pub-subjects { display: flex; gap: .45rem; flex-wrap: wrap; margin-top: 1.1rem; }
+#publication-explorer .pub-pill {
+  border: 1px solid var(--pub-line);
+  border-radius: 2rem;
+  background: transparent;
+  color: var(--pub-ink);
+  font-size: .875rem;
+  min-height: 2.45rem;
+  padding: .4rem .9rem;
+  line-height: 1.3;
+}
+#publication-explorer .pub-pill[aria-pressed="true"], #publication-explorer .pub-person-count[aria-pressed="true"] {
+  background: var(--pub-ink);
+  border-color: var(--pub-ink);
+  color: #fff;
+}
+#publication-explorer .pub-pill:hover:not([aria-pressed="true"]) { background: var(--pub-soft); border-color: #a4b7aa; }
+#publication-explorer .pub-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16.5rem, 28%);
+  grid-template-areas: "results sidebar";
+  align-items: start;
+  gap: clamp(1.75rem, 4.3vw, 4.2rem);
+}
+#publication-explorer .pub-layout.pub-single { grid-template-columns: minmax(0,1fr); grid-template-areas: "results"; }
+#publication-explorer .pub-main { grid-area: results; min-width: 0; }
+#publication-explorer .pub-aside { grid-area: sidebar; min-width: 0; }
+#publication-explorer .pub-panel {
+  border: 1px solid #c7d4c7;
+  background: #eff4ed;
+  border-radius: .55rem;
+  padding: 1.25rem 1.3rem .9rem;
+}
+#publication-explorer .pub-panel > summary, #publication-explorer .pub-more > summary {
+  list-style: none;
+  cursor: pointer;
+  color: var(--pub-ink);
+}
+#publication-explorer summary::-webkit-details-marker { display: none; }
+#publication-explorer .pub-panel > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+}
+#publication-explorer .pub-panel h2 {
+  margin: 0;
+  color: var(--pub-ink);
+  font-family: var(--pub-serif);
+  font-size: clamp(1.6rem, 2.15vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+#publication-explorer .pub-caret {
+  width: .57rem;
+  height: .57rem;
+  border-right: 1.5px solid;
+  border-bottom: 1.5px solid;
+  margin-right: .25rem;
+  transform: rotate(45deg);
+}
+#publication-explorer .pub-panel[open] .pub-caret { transform: rotate(225deg); }
+#publication-explorer .pub-panel > p {
+  margin: .85rem 0;
+  font-size: .9375rem;
+  line-height: 1.45;
+  color: var(--pub-muted);
+}
+#publication-explorer.pub-ready .pub-panel > .pub-side-hint {
+  display: block;
+  margin-top: -.3rem;
+  font-size: .875rem;
+}
+#publication-explorer .pub-people { margin: .85rem 0 0; padding: 0; list-style: none; }
+#publication-explorer .pub-people li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: .85rem 0;
+  border-top: 1px solid #cbd6c8;
+}
+#publication-explorer .pub-profile {
+  font-size: .97rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-decoration: underline;
+  text-decoration-color: #9db3a3;
+  text-underline-offset: .18em;
+}
+#publication-explorer .pub-people small {
+  display: block;
+  padding-top: .22rem;
+  font-size: .8125rem;
+  color: var(--pub-muted);
+  line-height: 1.35;
+}
+#publication-explorer .pub-person-count {
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #b9c9ba;
+  color: var(--pub-teal);
+  background: transparent;
+  font-size: .81rem;
+  font-weight: 600;
+  min-height: 2.15rem;
+  padding: .22rem .49rem;
+  border-radius: .3rem;
+  font-variant-numeric: tabular-nums;
+}
+#publication-explorer .pub-more { border-top: 1px solid #cbd6c8; }
+#publication-explorer .pub-more > summary {
+  padding: .85rem 0 .1rem;
+  font-size: .91rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  color: var(--pub-teal);
+}
+#publication-explorer .pub-person-filter {
+  display: flex;
+  gap: .7rem;
+  align-items: baseline;
+  font-size: .875rem;
+  margin-top: .65rem;
+}
+#publication-explorer .pub-person-filter button, #publication-explorer .pub-status-row button,
+#publication-explorer .pub-cite {
+  padding: .23rem .1rem;
+  background: transparent;
+  color: var(--pub-teal);
+  font-style: normal;
+  border: 0;
+  box-shadow: none;
+  font-size: .875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+#publication-explorer .pub-status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+  font-size: .9rem;
+  color: var(--pub-muted);
+}
+#publication-explorer .pub-actions { display: flex; column-gap: .8rem; }
+#publication-explorer .pub-actions button:disabled { color: #68726b; cursor: default; text-decoration: none; }
+#publication-explorer .pub-group {
+  margin: 1.55rem 0 3rem;
+  padding: 0;
+  border: 0;
+}
+#publication-explorer .pub-group > header {
+  position: static;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 0 .9rem;
+  border: 0;
+  border-bottom: 1.5px solid var(--pub-ink);
+  box-shadow: none;
+  background: none;
+}
+#publication-explorer .pub-group > header h3, #publication-explorer .pub-empty h3 {
+  margin: 0;
+  font-family: var(--pub-serif);
+  color: var(--pub-ink);
+  font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+#publication-explorer .pub-group > header span { flex: none; color: var(--pub-muted); font-size: .875rem; }
+#publication-explorer .pub-group > ul { list-style: none; padding: 0; margin: 0; }
+#publication-explorer .pub-paper {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0,1fr);
+  gap: clamp(.65rem, 1.4vw, 1.45rem);
+  padding: 1.2rem 0;
+  margin: 0;
+  border-bottom: 1px solid var(--pub-line);
+}
+#publication-explorer .pub-year {
+  color: var(--pub-rust);
+  padding-top: .18rem;
+  font-size: .9rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+#publication-explorer .pub-citation { min-width: 0; }
+#publication-explorer .pub-citation h4 {
+  font: inherit;
+  margin: 0;
+  color: var(--pub-ink);
+  font-size: 1.1rem;
+  font-weight: 650;
+  line-height: 1.38;
+  letter-spacing: -.018em;
+  overflow-wrap: anywhere;
+}
+#publication-explorer .pub-citation h4 a { text-decoration: underline; text-decoration-color: #b8c8bb; text-underline-offset: .15em; }
+#publication-explorer a:hover { text-decoration-color: currentColor; color: var(--pub-teal); }
+#publication-explorer .pub-authors, #publication-explorer .pub-venue {
+  margin: .32rem 0 0;
+  color: var(--pub-muted);
+  line-height: 1.5;
+  font-size: .94rem;
+  overflow-wrap: anywhere;
+}
+#publication-explorer .pub-byline summary { cursor: pointer; list-style: none; }
+#publication-explorer .pub-byline summary span { color: var(--pub-teal); text-decoration: underline; text-underline-offset: .2em; }
+#publication-explorer .pub-byline > p { margin: .35rem 0 0; font: inherit; color: inherit; }
+#publication-explorer .pub-venue { color: var(--pub-teal); font-size: .9rem; }
+#publication-explorer .pub-cite { margin-top: .2rem; }
+#publication-explorer .pub-empty {
+  margin: 1.5rem 0 0;
+  padding: 1.5rem;
+  border: 1px solid var(--pub-line);
+  border-radius: .3rem;
+}
+#publication-explorer .pub-empty p { margin: .65rem 0 0; }
+#publication-explorer .pub-dialog {
+  position: fixed;
+  padding: clamp(1.2rem, 3vw, 2.2rem);
+  width: min(41rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  border: 1px solid var(--pub-line);
+  color: var(--pub-ink);
+  background: #fff;
+  border-radius: .65rem;
+}
+#publication-explorer .pub-dialog::backdrop { background: rgba(10,36,34,.62); }
+#publication-explorer .pub-dialog-head, #publication-explorer .pub-dialog-actions { display: flex; align-items: center; gap: 1rem; }
+#publication-explorer .pub-dialog-head { justify-content: space-between; }
+#publication-explorer .pub-dialog h2 { font-family: var(--pub-serif); margin: 0; font-size: 1.8rem; }
+#publication-explorer .pub-dialog pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+  line-height: 1.5;
+  background: #eff4ed;
+  padding: 1rem;
+}
+#publication-explorer .pub-dialog button {
+  padding: .5rem .8rem;
+  min-height: 2.5rem;
+  color: var(--pub-ink);
+  border: 1px solid var(--pub-line);
+  border-radius: .35rem;
+  background: #fff;
+  font-size: .9rem;
+  font-weight: 600;
+}
+#publication-explorer .pub-dialog button[data-copy] { background: var(--pub-ink); color: #fff; }
+#publication-explorer .pub-dialog [data-copy-status]:empty { margin: 0; }
+@media (max-width: 58rem) {
+  #publication-explorer .pub-layout { grid-template-columns: minmax(0,1fr); grid-template-areas: "sidebar" "results"; gap: 1.5rem; }
+  #publication-explorer .pub-panel { padding: 1rem 1.15rem; }
+  #publication-explorer .pub-tools { margin-bottom: 1.25rem; }
+}
+@media (max-width: 40rem) {
+  #publication-explorer .pub-search-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .75rem; }
+  #publication-explorer .pub-search { grid-column: 1 / -1; }
+  #publication-explorer .pub-group { margin: 1.2rem 0 2rem; }
+  #publication-explorer .pub-paper { grid-template-columns: 1fr; gap: .25rem; }
+  #publication-explorer .pub-year { padding: 0; }
+  #publication-explorer .pub-pill { padding-inline: .68rem; }
+}
+
+#publication-explorer .pub-collections {
+  margin: 0 0 1.35rem; padding: 0; border: 0; min-width: 0;
+}
+#publication-explorer .pub-collections legend {
+  margin: 0 0 .4rem; padding: 0; color: var(--pub-ink);
+  font-family: inherit; font-size: .875rem; font-weight: 650; line-height: 1.3;
+}
+#publication-explorer .pub-collections > div { display: flex; flex-wrap: wrap; gap: .35rem; }
+#publication-explorer .pub-collection { position: relative; cursor: pointer; }
+#publication-explorer .pub-collection input {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; border: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+#publication-explorer .pub-collection > span {
+  display: inline-flex; justify-content: center; align-items: baseline; gap: .5rem;
+  min-height: 2.65rem; padding: .6rem .88rem; color: var(--pub-teal);
+  background: #eff4ec; border: 1px solid #bfcec2; border-radius: .35rem;
+  font-size: .9375rem; line-height: 1.35; font-weight: 650;
+}
+#publication-explorer .pub-collection b { font-size: .84rem; font-variant-numeric: tabular-nums; }
+#publication-explorer .pub-collection input:checked + span { background: var(--pub-ink); border-color: var(--pub-ink); color: white; }
+#publication-explorer .pub-collection input:focus-visible + span { outline: .17rem solid var(--pub-rust); outline-offset: .16rem; }
+#publication-explorer .pub-origin { margin: 0 0 .25rem; color: var(--pub-muted); font-size: .8125rem; font-weight: 600; }
+#publication-explorer .pub-record-note { margin: .35rem 0 0; color: var(--pub-muted); font-size: .9rem; line-height: 1.45; }
+#publication-explorer .pub-static-count:not([data-count-for="all"]) { display: none; }
+
+/* Keep the source-list selector usable when a browser reads the static page without JavaScript. */
+#publication-explorer:not(.pub-ready):has(.pub-collection input[value="journal"]:checked) :is(.pub-paper:not([data-collection="journal"]), .pub-group:not([data-lists~="journal"]), .pub-static-count[data-count-for="all"]),
+#publication-explorer:not(.pub-ready):has(.pub-collection input[value="conference"]:checked) :is(.pub-paper:not([data-collection="conference"]), .pub-group:not([data-lists~="conference"]), .pub-static-count[data-count-for="all"]) { display: none; }
+#publication-explorer:not(.pub-ready):has(.pub-collection input[value="journal"]:checked) .pub-static-count[data-count-for="journal"],
+#publication-explorer:not(.pub-ready):has(.pub-collection input[value="conference"]:checked) .pub-static-count[data-count-for="conference"] { display: inline; }
