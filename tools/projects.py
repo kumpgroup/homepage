@@ -26,10 +26,6 @@ def groups(projects):
     return [(key, label, buckets[key]) for key, label in STATUS_GROUPS if buckets[key]]
 
 
-def funding_text(project):
-    return project.get("funding") or "Amount not reported"
-
-
 def support_sources(project):
     sponsor = project.get("sponsor") or project.get("funder") or ""
     programme = project.get("type") or project.get("call") or ""
@@ -67,7 +63,6 @@ def project_list_item(project, root):
     <div class="kp-project-copy"><h3><a href="{h(path(root, project['id']))}">{h(title)}</a></h3>
     {f'<p>{h(brief)}</p>' if brief and brief != title else ''}
     {f'<p class="kp-meta">{h(meta)}</p>' if meta else ''}</div>
-    <dl class="kp-support"><dt>Funding</dt><dd>{h(funding_text(project))}</dd></dl>
     </article>"""
 
 
@@ -91,8 +86,7 @@ def funding_row(project, root):
     date_html = f'<small>{h(dates)}</small>' if dates else ''
     return f"""<tr role="row"><th scope="row" role="rowheader">
     <a href="{h(path(root, project['id']))}">{h(project['title'])}</a>{date_html}</th>
-    <td role="cell" data-label="Funder and programme">{funding_source}</td>
-    <td role="cell" data-label="Support">{h(funding_text(project))}</td></tr>"""
+    <td role="cell" data-label="Funder and programme">{funding_source}</td></tr>"""
 
 
 def funding_page(data, root):
@@ -103,10 +97,9 @@ def funding_page(data, root):
         sections.append(f"""<section class="kp-group kp-funding-group" id="{key}" aria-labelledby="kp-{key}">
         <h2 id="kp-{key}">{label}</h2>
         <table class="kp-table" role="table" aria-labelledby="kp-{key}"><thead role="rowgroup"><tr role="row">
-        <th scope="col" role="columnheader">Project</th><th scope="col" role="columnheader">Funder and programme</th>
-        <th scope="col" role="columnheader">Reported support</th></tr></thead>
+        <th scope="col" role="columnheader">Project</th><th scope="col" role="columnheader">Funder and programme</th></tr></thead>
         <tbody role="rowgroup">{rows}</tbody></table></section>""")
-    return (intro("Funding", "Funding and in-kind support for each project, with consortium totals and Koç University allocations identified where reported.", root, "funding") +
+    return (intro("Funding", "Sponsors and programmes supporting the group’s ongoing and completed projects.", root, "funding") +
             '<div class="ks-wrap kp-body">' + section_links(grouped) + "".join(sections) + '</div>')
 
 
@@ -137,8 +130,7 @@ def detail(project, data, root):
     links = "".join(item for item in (field_link, source_link) if item)
     sponsor, programme = support_sources(project)
     rows = (("Status", project.get("status")), ("Funder", sponsor), ("Programme", programme),
-            ("Funding", funding_text(project)), ("Period", project.get("duration")),
-            ("Participation", project.get("role")))
+            ("Period", project.get("duration")), ("Participation", project.get("role")))
     facts = "".join(f'<div><dt>{h(k)}</dt><dd>{h(v)}</dd></div>' for k, v in rows if v)
     return header + f"""<div class="ks-wrap">{nav(root, None)}</div>
     <div class="ks-wrap ks-reading ks-body"><div class="ks-prose">

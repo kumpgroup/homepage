@@ -154,9 +154,7 @@ def member_portrait(root, name, portrait, featured=False):
     return f'<figure class="ks-member-portrait">{image}{caption}</figure>'
 
 
-def group_rows(group, label, records, related, current_topics, member_profiles, root):
-    if not records:
-        return ""
+def group_rows(group, label, records, member_profiles, root):
     rows = []
     for item in records:
         name = item["name"]
@@ -172,20 +170,6 @@ def group_rows(group, label, records, related, current_topics, member_profiles, 
             appointment_html = f'<p class="ks-appointment"><strong>Current position</strong> {job}{credit}</p>'
             if category.casefold() == title.casefold():
                 category = ""
-        extra = current_topics.get(name, {}) if group == "students" else {}
-        topic = str(item.get("topic") or "").strip()
-        thesis = str(extra.get("topic") or "").strip()
-        if thesis and thesis.casefold() != topic.casefold():
-            topic = (topic.rstrip(".") + ". " if topic else "") + thesis
-        note = item.get("note") or ""
-        coadvisor = item.get("coadvisor") or extra.get("coadvisor")
-        if coadvisor:
-            note = " ".join(x for x in (note, "Co-advised by " + coadvisor.rstrip(".") + ".") if x)
-        source = item.get("source") or item.get("url")
-        cross = ""
-        if name in related:
-            target_group, target_text = related[name]
-            cross = link("#" + person_id(target_group, name), target_text)
         research = item.get("researchProfile", {})
         email = item.get("email")
         contacts = inline_links([
@@ -193,25 +177,14 @@ def group_rows(group, label, records, related, current_topics, member_profiles, 
             *social_links(profile),
             ext(research.get("url"), research.get("label")),
         ])
-        foot = inline_links([cross, ext(source, "Thesis record")])
         membership = f'<span class="ks-member-degree">{h(category)}</span>' if category else ""
         date = f'<p class="ks-member-period">{h(item["period"])}</p>' if item.get("period") else ""
+        details = appointment_html + para(item.get("bio") or item.get("topic"))
+        detail_column = f'<div class="ks-member-topic">{details}</div>' if details else ""
         rows.append(f"""<li id="{h(person_id(group, name))}" class="ks-member-row">
             <div><h3>{h(name)}</h3>{membership}{date}{contacts}{member_portrait(root, name, profile.get("portrait"))}</div>
-            <div class="ks-member-topic">{appointment_html}{para(item.get('bio') or topic)}{f'<p class="ks-member-note">{h(note)}</p>' if note else ''}{foot}</div>
-        </li>""")
-    summary = ""
-    if group == "theses":
-        degrees = []
-        for degree, label_name in (("PhD", "PhD theses"), ("MSc", "master’s theses")):
-            matches = [record for record in records if record.get("degree") == degree]
-            if matches:
-                cosupervised = sum(bool(record.get("coadvisor")) for record in matches)
-                detail = f" ({cosupervised} co-supervised)" if cosupervised else ""
-                degrees.append(f"{len(matches)} {label_name}{detail}")
-        if degrees:
-            summary = '<p class="ks-thesis-summary">' + h(" and ".join(degrees)) + '.</p>'
-    return f'<section class="ks-roster-section" id="{group}" aria-labelledby="{group}-title"><h2 id="{group}-title">{h(label)}</h2>{summary}<ul>{"".join(rows)}</ul></section>'
+            {detail_column}</li>""")
+    return f'<section class="ks-roster-section" id="{group}" aria-labelledby="{group}-title"><h2 id="{group}-title">{h(label)}</h2><ul>{"".join(rows)}</ul></section>'
 
 
 def people(data, root):
@@ -225,30 +198,20 @@ def people(data, root):
     profiles = inline_links([resume_link, ext(pi.get("website") or settings.get("profile"), "University profile"),
                              *social_links(profile)])
     roster = data["roster"]
-    current_students = roster["currentStudents"]
-    current_names = {r["name"] for r in current_students}
-    current_topics = {r["name"]: r for r in roster["supervisedTheses"]
-                      if r["name"] in current_names and r.get("status") == "current"}
-    completed = [r for r in roster["supervisedTheses"] if r.get("status") != "current"]
     current_fellows = [r for r in roster["postdocs"] if r.get("status") == "current"]
     former_fellows = [r for r in roster["postdocs"] if r.get("status") == "former"]
-    thesis_links = {r["name"]: ("theses", "Supervised thesis") for r in completed}
-    research_staff = roster.get("researchStaff", [])
-    current_roles = {r["name"]: ("postdocs", "Current postdoctoral role") for r in current_fellows}
-    current_roles.update({r["name"]: ("staff", "Current research staff role") for r in research_staff})
     groups = [
-        ("postdocs", "Current postdoctoral researchers", current_fellows, thesis_links),
-        ("staff", "Research staff", research_staff, thesis_links),
-        ("students", "Current graduate students", current_students, {}),
-        ("undergraduates", "Undergraduate researchers", roster.get("undergraduates", []), {}),
-        ("theses", "Graduate alumni & supervised theses", completed, current_roles),
-        ("former-postdocs", "Former postdoctoral researchers", former_fellows, {}),
+        ("postdocs", "Current postdoctoral researchers", current_fellows),
+        ("staff", "Research staff", roster.get("researchStaff", [])),
+        ("students", "Current graduate students", roster["currentStudents"]),
+        ("undergraduates", "Undergraduate researchers", roster.get("undergraduates", [])),
+        ("alumni", "Graduate alumni", roster["alumni"]),
+        ("former-postdocs", "Former postdoctoral researchers", former_fellows),
     ]
     available = [row for row in groups if row[2]]
-    index_links = "".join(f'<li>{link("#" + key, label, "ks-index-link")}</li>' for key, label, _, _ in available)
-    sections = "".join(group_rows(key, label, group, refs, current_topics, member_profiles, root)
-                       for key, label, group, refs in available)
-    return intro("People", "Meet the researchers and students working with Assoc. Prof. Dr. Mehmet Cengiz Onbaşlı, and explore graduate theses and alumni of KUMP.") + f"""
+    index_links = "".join(f'<li>{link("#" + key, label, "ks-index-link")}</li>' for key, label, _ in available)
+    sections = "".join(group_rows(key, label, group, member_profiles, root) for key, label, group in available)
+    return intro("People", "Meet the group’s researchers, students, and alumni.") + f"""
     <div class="ks-wrap ks-body ks-directory">
     <article class="ks-person ks-person-compact">{portrait}
     <div class="ks-person-copy"><p class="ks-meta">Principal investigator</p><h2>{h(title)}</h2>

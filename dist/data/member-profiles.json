@@ -3,9 +3,7 @@
     "linkedin": "https://www.linkedin.com/in/mconbasli",
     "github": "https://github.com/onbasli",
     "portrait": {
-      "path": "assets/img/members/mehmet-cengiz-onbasli.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://www.linkedin.com/in/mconbasli"
+      "path": "assets/img/members/mehmet-cengiz-onbasli.jpg"
     },
     "githubEvidence": {
       "note": "The account gives the PI’s full name and Koç University affiliation.",
@@ -18,41 +16,33 @@
     "linkedin": "https://tr.linkedin.com/in/ahmad-el-zatari-80798b170",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/ahmad-el-zatari.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/ahmad-el-zatari-80798b170"
+      "path": "assets/img/members/ahmad-el-zatari.jpg"
     }
   },
   "Sattar Akbari Nakhjavani": {
     "linkedin": "https://fi.linkedin.com/in/sattar-nakhjavani-a005b787",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/sattar-akbari-nakhjavani.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://fi.linkedin.com/in/sattar-nakhjavani-a005b787"
+      "path": "assets/img/members/sattar-akbari-nakhjavani.jpg"
     }
   },
   "Berna Akgenç Hanedar": {
     "linkedin": "https://tr.linkedin.com/in/berna-akgenc-hanedar-67977955",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/berna-akgenc-hanedar.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/berna-akgenc-hanedar-67977955"
+      "path": "assets/img/members/berna-akgenc-hanedar.jpg"
     }
   },
   "Arash Mousavi Cheghabouri": {
     "linkedin": "https://fi.linkedin.com/in/arashmousavi1",
     "github": "https://github.com/arash-mc",
     "portrait": {
-      "path": "assets/img/members/arash-mousavi-cheghabouri.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://fi.linkedin.com/in/arashmousavi1"
+      "path": "assets/img/members/arash-mousavi-cheghabouri.jpg"
     },
     "githubEvidence": {
-      "note": "The account displays his full name, publishes his thesis material and has a fork of Aykut Can Önel’s TmIG repository.",
+      "note": "The account displays his full name and has a fork of Aykut Can Önel’s TmIG repository.",
       "sources": [
-        "https://github.com/arash-mc/thesis_suplementary"
+        "https://github.com/arash-mc/Ovf-files-for-tmig"
       ]
     }
   },
@@ -60,9 +50,7 @@
     "linkedin": "https://uk.linkedin.com/in/rawana-yagan-8a984581",
     "github": "https://github.com/ryagan",
     "portrait": {
-      "path": "assets/img/members/rawana-yagan.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://uk.linkedin.com/in/rawana-yagan-8a984581"
+      "path": "assets/img/members/rawana-yagan.jpg"
     },
     "githubEvidence": {
       "note": "The account gives her full name, lists spintronics and micromagnetism, and hosts micromagnetic modelling code. Sheffield lists her spintronics research.",
@@ -75,9 +63,7 @@
     "linkedin": "https://tr.linkedin.com/in/aykut-can-onel-a34bb7214",
     "github": "https://github.com/AykutCanOnel",
     "portrait": {
-      "path": "assets/img/members/aykut-can-onel.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/aykut-can-onel-a34bb7214"
+      "path": "assets/img/members/aykut-can-onel.jpg"
     },
     "githubEvidence": {
       "note": "The account matches all three names and owns the TmIG magnetic simulation repository forked by fellow group member Arash Mousavi Cheghabouri.",
@@ -90,99 +76,77 @@
     "linkedin": "https://tr.linkedin.com/in/roya-kavkhani-b84387289",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/roya-kavkhani.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/roya-kavkhani-b84387289"
+      "path": "assets/img/members/roya-kavkhani.jpg"
     }
   },
   "Arooba Maryyam": {
     "linkedin": "https://tr.linkedin.com/in/arooba-m-813734139",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/arooba-maryyam.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/arooba-m-813734139"
+      "path": "assets/img/members/arooba-maryyam.jpg"
     }
   },
   "Ebrahim Zahrabi": {
     "linkedin": "https://tr.linkedin.com/in/ebrahim-zahrabi",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/ebrahim-zahrabi.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/ebrahim-zahrabi"
+      "path": "assets/img/members/ebrahim-zahrabi.jpg"
     }
   },
   "Kerem Anar": {
     "linkedin": "https://tr.linkedin.com/in/keremanar",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/kerem-anar.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/keremanar"
+      "path": "assets/img/members/kerem-anar.jpg"
     }
   },
   "Derya Bektaş": {
     "linkedin": "https://tr.linkedin.com/in/derya-bekta%C5%9F-583a54131",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/derya-bektas.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/derya-bekta%C5%9F-583a54131"
+      "path": "assets/img/members/derya-bektas.jpg"
     }
   },
   "Hülya Gürçay": {
     "linkedin": "https://www.linkedin.com/in/h%C3%BClya-g-18440915b/",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/hulya-gurcay.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://www.linkedin.com/in/h%C3%BClya-g-18440915b/"
+      "path": "assets/img/members/hulya-gurcay.jpg"
     }
   },
   "Aysa Azmoudeh": {
     "linkedin": "https://tr.linkedin.com/in/aysa-azmoudeh-900a13155",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/aysa-azmoudeh.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/aysa-azmoudeh-900a13155"
+      "path": "assets/img/members/aysa-azmoudeh.jpg"
     }
   },
   "Soheila Elmi": {
     "linkedin": "https://tr.linkedin.com/in/soheila-elmi-a74882100",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/soheila-elmi.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/soheila-elmi-a74882100"
+      "path": "assets/img/members/soheila-elmi.jpg"
     }
   },
   "Parsa Kaviani": {
     "linkedin": "https://tr.linkedin.com/in/parsa-kaviani",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/parsa-kaviani.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/parsa-kaviani"
+      "path": "assets/img/members/parsa-kaviani.jpg"
     }
   },
   "Hilal Esra Yaldız": {
     "linkedin": "https://tr.linkedin.com/in/hilal-esra-yaldiz-236380160",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/hilal-esra-yaldiz.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/hilal-esra-yaldiz-236380160"
+      "path": "assets/img/members/hilal-esra-yaldiz.jpg"
     }
   },
   "Egemen Acar": {
     "linkedin": "https://tr.linkedin.com/in/egemen-acar",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/egemen-acar.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/egemen-acar"
+      "path": "assets/img/members/egemen-acar.jpg"
     }
   },
   "Oytun Er": {
@@ -194,9 +158,7 @@
     "linkedin": "https://tr.linkedin.com/in/ali-orhun-demirelli",
     "github": "https://github.com/aliorhund",
     "portrait": {
-      "path": "assets/img/members/ali-orhun-demirelli.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/ali-orhun-demirelli"
+      "path": "assets/img/members/ali-orhun-demirelli.jpg"
     },
     "githubEvidence": {
       "note": "The GitHub account gives his full name and describes him as a Koç University electrical engineering student and undergraduate researcher, matching his submitted biography and LinkedIn profile.",
@@ -210,18 +172,14 @@
     "linkedin": "https://tr.linkedin.com/in/ahmet-bahad%C4%B1r-trabzon-2b3b51252",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/ahmet-bahadir-trabzon.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/ahmet-bahad%C4%B1r-trabzon-2b3b51252"
+      "path": "assets/img/members/ahmet-bahadir-trabzon.jpg"
     }
   },
   "İbrahim Ege Doğan": {
     "linkedin": "https://tr.linkedin.com/in/ibrahim-ege-dogan",
     "github": "https://github.com/ibrahimegedogan",
     "portrait": {
-      "path": "assets/img/members/ibrahim-ege-dogan.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/ibrahim-ege-dogan"
+      "path": "assets/img/members/ibrahim-ege-dogan.jpg"
     },
     "githubEvidence": {
       "note": "His GitHub account gives his exact full name and identifies him as a Koç University electrical engineering student, matching the submitted biography and LinkedIn profile.",
@@ -235,9 +193,7 @@
     "linkedin": "https://www.linkedin.com/in/fatihaguler/",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/fatih-abdullahcan-guler.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://www.linkedin.com/in/fatihaguler/"
+      "path": "assets/img/members/fatih-abdullahcan-guler.jpg"
     }
   },
   "Soheila Kharratian": {
@@ -253,9 +209,7 @@
     "linkedin": "https://uk.linkedin.com/in/soyerserhat",
     "github": "https://github.com/serhatsoyer",
     "portrait": {
-      "path": "assets/img/members/serhat-soyer.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://uk.linkedin.com/in/soyerserhat"
+      "path": "assets/img/members/serhat-soyer.jpg"
     },
     "githubEvidence": {
       "note": "His GitHub profile links the exact LinkedIn handle in the member list and hosts his inertial navigation work.",
@@ -269,18 +223,14 @@
     "linkedin": "https://ca.linkedin.com/in/saeedeh245a06a9",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/saeedeh-mokarian-zanjani.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://ca.linkedin.com/in/saeedeh245a06a9"
+      "path": "assets/img/members/saeedeh-mokarian-zanjani.jpg"
     }
   },
   "Buse Bilgin": {
     "linkedin": "https://se.linkedin.com/in/buseebrem",
     "github": "https://github.com/bebrem",
     "portrait": {
-      "path": "assets/img/members/buse-bilgin.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://se.linkedin.com/in/buseebrem"
+      "path": "assets/img/members/buse-bilgin.jpg"
     },
     "githubEvidence": {
       "note": "The account identifies Buse Bilgin by full name. Her first-author paper with Mehmet Cengiz Onbaşlı credits her for the code and links to this account's SERS optimization repository.",
@@ -294,24 +244,19 @@
     "linkedin": "https://tr.linkedin.com/in/hasan-firat-yildiz",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/hasan-firat-yildiz.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/hasan-firat-yildiz"
+      "path": "assets/img/members/hasan-firat-yildiz.jpg"
     }
   },
   "Hülya Torun": {
     "linkedin": "https://www.linkedin.com/in/hulyatorun",
     "github": "https://github.com/HulyaTorun",
     "portrait": {
-      "path": "assets/img/members/hulya-torun.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://www.linkedin.com/in/hulyatorun"
+      "path": "assets/img/members/hulya-torun.jpg"
     },
     "githubEvidence": {
-      "note": "Her original Glioblastoma-Raman-Spectra-Classification repository identifies her Koç master's thesis by its full title. Her Stanford profile independently documents her brain tumor diagnostic research.",
+      "note": "Her GitHub account hosts Raman spectroscopy classification code. Her Stanford profile documents her brain tumor diagnostic research.",
       "sources": [
-        "https://github.com/HulyaTorun/Glioblastoma-Raman-Spectra-Classification",
-        "https://thesis.rawdatalibrary.net/en/thesis/raman-spectroscopic-microscopic-analysis-tissue-type-molecular-composition",
+        "https://github.com/HulyaTorun",
         "https://profiles.stanford.edu/hulyatorun"
       ]
     }
@@ -320,9 +265,7 @@
     "linkedin": "https://uk.linkedin.com/in/gizemtanriver",
     "github": "https://github.com/gizemtanriver",
     "portrait": {
-      "path": "assets/img/members/gizem-tanriver.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://uk.linkedin.com/in/gizemtanriver"
+      "path": "assets/img/members/gizem-tanriver.jpg"
     },
     "githubEvidence": {
       "note": "This account hosts the oral-lesion detection tool and food-adulteration code for her published studies. The literature explicitly identifies this account as the source of the latter code.",
@@ -337,9 +280,7 @@
     "linkedin": "https://de.linkedin.com/in/bugratufan",
     "github": "https://github.com/bugratufan",
     "portrait": {
-      "path": "assets/img/members/bugra-tufan.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://de.linkedin.com/in/bugratufan"
+      "path": "assets/img/members/bugra-tufan.jpg"
     },
     "githubEvidence": {
       "note": "His personal site describes his Koç University master's work on single-photon detector readout and links this GitHub profile alongside the same LinkedIn account as the roster.",
@@ -353,18 +294,14 @@
     "linkedin": "https://tr.linkedin.com/in/%C5%9Fahinde-kesgin",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/sahinde-kesgin.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://tr.linkedin.com/in/%C5%9Fahinde-kesgin"
+      "path": "assets/img/members/sahinde-kesgin.jpg"
     }
   },
   "Wael Ali Saeed Aldulaimi": {
     "linkedin": "https://www.linkedin.com/in/wael-ali-saeed-aldulaimi-497502189/",
     "github": null,
     "portrait": {
-      "path": "assets/img/members/wael-ali-saeed-aldulaimi.jpg",
-      "credit": "LinkedIn profile photo",
-      "source": "https://www.linkedin.com/in/wael-ali-saeed-aldulaimi-497502189/"
+      "path": "assets/img/members/wael-ali-saeed-aldulaimi.jpg"
     }
   }
 }

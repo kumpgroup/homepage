@@ -141,14 +141,6 @@
       "role": "Koç University host",
       "description": "Develops integrated bulk acoustic wave resonators for stable frequency references in telecommunications and quantum devices.",
       "body": "",
-      "funding": "€150,000 project grant",
-      "amounts": [
-        {
-          "value": 150000,
-          "currency": "EUR",
-          "scope": "Project grant"
-        }
-      ],
       "source": "https://cordis.europa.eu/project/id/101293210",
       "image": "assets/art/acoustics.webp"
     },
@@ -165,24 +157,6 @@
       "role": "Koç University consortium partner",
       "description": "Develops benchmarks for comparing quantum and classical computing. Koç University co-develops use cases in graph classification and manufacturing simulation.",
       "body": "",
-      "funding": "€9,726,136.25 total consortium cost. Koç University accounts for €375,000 in eligible costs, including €187,500 in EU funding.",
-      "amounts": [
-        {
-          "value": 9726136.25,
-          "currency": "EUR",
-          "scope": "Total consortium cost"
-        },
-        {
-          "value": 375000,
-          "currency": "EUR",
-          "scope": "Koç University eligible costs"
-        },
-        {
-          "value": 187500,
-          "currency": "EUR",
-          "scope": "Net EU contribution to Koç University"
-        }
-      ],
       "source": "https://cordis.europa.eu/project/id/101194322",
       "image": "assets/art/computing.webp"
     },
@@ -195,12 +169,10 @@
       "sponsor": "EuroHPC Joint Undertaking",
       "call": "Quantum Access Pilot",
       "status": "Ongoing",
-      "duration": "2026 · six-month allocation",
+      "duration": "2026 · six months of in-kind computing access",
       "role": "Principal investigator",
       "description": "Benchmarks a quantum kernel for graph classification on the PIAST-Q trapped-ion computer in Poznań as part of QEC4QEA.",
       "body": "",
-      "funding": "22 QPU hours on PIAST-Q over six months (in-kind computing access)",
-      "amounts": [],
       "source": "",
       "image": "assets/art/computing.webp"
     },
@@ -217,19 +189,6 @@
       "role": "Koç University leads work package 1",
       "description": "Studies materials for quantum electrical resistance standards. Koç University grows thin films for devices that exploit the quantum anomalous Hall effect.",
       "body": "",
-      "funding": "€2,500,000 consortium budget, including €275,313 for Koç University (overhead included).",
-      "amounts": [
-        {
-          "value": 2500000,
-          "currency": "EUR",
-          "scope": "Consortium budget"
-        },
-        {
-          "value": 275313,
-          "currency": "EUR",
-          "scope": "Koç University budget, including overhead"
-        }
-      ],
       "source": "https://sites.google.com/inrim.it/quahmet/home",
       "image": "assets/art/materials.webp"
     },
@@ -246,14 +205,6 @@
       "role": "",
       "description": "Studies how defects in transition-metal dichalcogenide films affect spin coherence and the emission of individual photons.",
       "body": "",
-      "funding": "US$150,000 project grant",
-      "amounts": [
-        {
-          "value": 150000,
-          "currency": "USD",
-          "scope": "Project grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/materials.webp"
     },
@@ -270,8 +221,6 @@
       "role": "",
       "description": "Develops magnetometers that sense magnetic fields through the optical response of colour centres in diamond.",
       "body": "",
-      "funding": "Jointly funded by RVO and TÜBİTAK. Award amount unreported.",
-      "amounts": [],
       "source": "",
       "image": "assets/art/sensing.webp"
     },
@@ -288,14 +237,6 @@
       "role": "",
       "description": "Models magnetic skyrmions as building blocks for neuromorphic computing in sensors, machine learning and signal processing.",
       "body": "",
-      "funding": "₺2,100,000 project budget",
-      "amounts": [
-        {
-          "value": 2100000,
-          "currency": "TRY",
-          "scope": "Project budget"
-        }
-      ],
       "source": "",
       "image": "assets/art/spins.webp"
     },
@@ -312,14 +253,6 @@
       "role": "",
       "description": "Investigates how to grow tin telluride films and introduce dopants during materials development.",
       "body": "",
-      "funding": "₺2,316,000 project budget",
-      "amounts": [
-        {
-          "value": 2316000,
-          "currency": "TRY",
-          "scope": "Project budget"
-        }
-      ],
       "source": "",
       "image": "assets/art/materials.webp"
     },
@@ -336,14 +269,6 @@
       "role": "",
       "description": "Studies magnetic topological insulators and their heterostructures for converting heat into electricity, in collaboration with the University of Science and Technology of China.",
       "body": "",
-      "funding": "₺1,000,000 project budget",
-      "amounts": [
-        {
-          "value": 1000000,
-          "currency": "TRY",
-          "scope": "Project budget"
-        }
-      ],
       "source": "",
       "image": "assets/art/materials.webp"
     },
@@ -360,14 +285,6 @@
       "role": "",
       "description": "Investigates magnetic order and topological edge states in ultrathin kagome superconductors with the University of Science and Technology of China.",
       "body": "",
-      "funding": "₺1,000,000 project budget",
-      "amounts": [
-        {
-          "value": 1000000,
-          "currency": "TRY",
-          "scope": "Project budget"
-        }
-      ],
       "source": "",
       "image": "assets/art/materials.webp"
     },
@@ -384,8 +301,6 @@
       "role": "Koç University and Tohoku University collaboration",
       "description": "Studies how magneto-optical materials can control light across a surface for spatial light modulation.",
       "body": "",
-      "funding": "TÜBİTAK–JSPS bilateral grant. Award amount unreported.",
-      "amounts": [],
       "source": "",
       "image": "assets/art/photonics.webp"
     },
@@ -402,14 +317,6 @@
       "role": "Koç University host",
       "description": "Studied low-power computing with magnetic skyrmions. The project combined materials modelling, fabrication and tests of structures for generating and processing these magnetic textures.",
       "body": "",
-      "funding": "€2,500,000 project grant",
-      "amounts": [
-        {
-          "value": 2500000,
-          "currency": "EUR",
-          "scope": "Project grant"
-        }
-      ],
       "source": "https://cordis.europa.eu/project/id/948063",
       "image": "assets/art/spins.webp"
     },
@@ -426,14 +333,6 @@
       "role": "Koç University host",
       "description": "Investigated topological superconducting thin films for single-photon detectors, aiming for high detection efficiency and low uncertainty in photon arrival time.",
       "body": "",
-      "funding": "€150,000 project grant",
-      "amounts": [
-        {
-          "value": 150000,
-          "currency": "EUR",
-          "scope": "Project grant"
-        }
-      ],
       "source": "https://cordis.europa.eu/project/id/101100718",
       "image": "assets/art/photonics.webp"
     },
@@ -450,14 +349,6 @@
       "role": "Principal investigator",
       "description": "Investigated whether spin currents can mediate room-temperature entanglement between nitrogen-vacancy centres in diamond.",
       "body": "",
-      "funding": "₺897,000 project grant",
-      "amounts": [
-        {
-          "value": 897000,
-          "currency": "TRY",
-          "scope": "Project grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/materials.webp"
     },
@@ -474,19 +365,6 @@
       "role": "Co-principal investigator",
       "description": "Developed a chip for Raman analysis of brain-tumour tissue sections and a microscope for imaging tissue during surgery. The study examined molecular changes in tissue and serum.",
       "body": "",
-      "funding": "₺720,000 (€112,000 equivalent reported in the CV)",
-      "amounts": [
-        {
-          "value": 720000,
-          "currency": "TRY",
-          "scope": "Project grant"
-        },
-        {
-          "value": 112000,
-          "currency": "EUR",
-          "scope": "CV-reported equivalent of the same grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/sensing.webp"
     },
@@ -503,14 +381,6 @@
       "role": "",
       "description": "Fabricated oxide memory materials and measured how voltage, metal contacts and applied magnetic fields influence their magnetic and magnetoresistive properties.",
       "body": "",
-      "funding": "₺199,700 project grant",
-      "amounts": [
-        {
-          "value": 199700,
-          "currency": "TRY",
-          "scope": "Project grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/spins.webp"
     },
@@ -527,19 +397,6 @@
       "role": "Principal investigator for the sensor work package",
       "description": "Developed sensing and deep-learning applications for Tüpraş refineries.",
       "body": "",
-      "funding": "₺1,000,000 (€158,188 equivalent reported in the CV)",
-      "amounts": [
-        {
-          "value": 1000000,
-          "currency": "TRY",
-          "scope": "Seed fund"
-        },
-        {
-          "value": 158188,
-          "currency": "EUR",
-          "scope": "CV-reported equivalent of the same fund"
-        }
-      ],
       "source": "",
       "image": "assets/art/sensing.webp"
     },
@@ -556,14 +413,6 @@
       "role": "Co-principal investigator",
       "description": "Supported three doctoral researchers developing industrial sensors with Arçelik.",
       "body": "",
-      "funding": "€511,920 programme grant",
-      "amounts": [
-        {
-          "value": 511920,
-          "currency": "EUR",
-          "scope": "Programme grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/sensing.webp"
     },
@@ -580,19 +429,6 @@
       "role": "Sensor chip design and testing",
       "description": "Designed and tested sensor chips for detecting SARS-CoV-2 in clinical swab samples, working with researchers in clinical medicine, microbiology and electrical engineering.",
       "body": "",
-      "funding": "₺707,700 (€82,000 equivalent reported in the CV)",
-      "amounts": [
-        {
-          "value": 707700,
-          "currency": "TRY",
-          "scope": "Project grant"
-        },
-        {
-          "value": 82000,
-          "currency": "EUR",
-          "scope": "CV-reported equivalent of the same grant"
-        }
-      ],
       "source": "",
       "image": "assets/art/sensing.webp"
     },
@@ -609,14 +445,6 @@
       "role": "",
       "description": "Supported multi-project wafer fabrication of photonic chips for measuring optical fibres, followed by packaging for characterisation and functional testing.",
       "body": "",
-      "funding": "€12,000 fabrication sponsorship",
-      "amounts": [
-        {
-          "value": 12000,
-          "currency": "EUR",
-          "scope": "Multi-project wafer fabrication sponsorship"
-        }
-      ],
       "source": "",
       "image": "assets/art/photonics.webp"
     },
@@ -633,14 +461,6 @@
       "role": "Spin-off award recipient: VRables A.Ş.",
       "description": "Supported a spin-off developing, optimising and testing photonic integrated circuits.",
       "body": "",
-      "funding": "₺200,000 awarded to VRables A.Ş.",
-      "amounts": [
-        {
-          "value": 200000,
-          "currency": "TRY",
-          "scope": "Grant to VRables A.Ş."
-        }
-      ],
       "source": "",
       "image": "assets/art/photonics.webp"
     },
@@ -657,14 +477,6 @@
       "role": "Spin-off award recipient: Actinfly A.Ş.",
       "description": "Supported a spin-off designing, assembling and testing autonomous aircraft and their software.",
       "body": "",
-      "funding": "₺200,000 awarded to Actinfly A.Ş.",
-      "amounts": [
-        {
-          "value": 200000,
-          "currency": "TRY",
-          "scope": "Grant to Actinfly A.Ş."
-        }
-      ],
       "source": "",
       "image": ""
     }
@@ -818,23 +630,26 @@
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "Fall 2022 – present",
-        "topic": "Superconducting nanowire single-photon detectors.",
-        "status": "current"
+        "status": "current",
+        "bio": [
+          "Arooba studies how superconducting nanowires can detect individual photons."
+        ]
       },
       {
         "name": "Ebrahim Zahrabi",
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "Fall 2022 – present",
-        "topic": "Topological insulator films and heterostructures for the quantum anomalous Hall effect.",
-        "status": "current"
+        "status": "current",
+        "bio": [
+          "I grow Bi₂Te₃, Sb-alloyed (Bi,Sb)₂Te₃ and magnetic V-doped (Bi,Sb)₂Te₃ topological insulator thin films by molecular beam epitaxy and study how their structure controls electronic transport as a step toward the quantum anomalous Hall effect (QAHE). I am currently a PhD student in Electrical and Electronics Engineering at KUMP, Koç University, working with Assoc. Prof. Mehmet Cengiz Onbaşlı. Previously, I completed my M.Sc. in MEMS/NEMS Engineering at the University of Tabriz, and my earlier degree is a B.Sc. in Electrical and Electronic Engineering from Urmia University."
+        ]
       },
       {
         "name": "Kerem Anar",
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "Fall 2023 – present",
-        "topic": "Coherent optical emitters based on point and line defects for quantum networks.",
         "status": "current",
         "role": "Ph.D. candidate",
         "institution": "Koç University",
@@ -848,22 +663,21 @@
         "degree": "MSc",
         "program": "Materials Science and Engineering",
         "period": "Spring 2024 – present",
-        "topic": "Design and analysis of an eight-transmon quantum processor.",
         "status": "current",
-        "note": "Thesis manuscript completed."
+        "bio": [
+          "Derya designs and analyzes a quantum processor that uses eight transmon qubits."
+        ]
       },
       {
         "name": "Hülya Gürçay",
         "degree": "MSc",
         "program": "Materials Science and Engineering",
         "period": "Fall 2024 – present",
-        "topic": "Topological semimetals for spintronic devices.",
         "status": "current",
-        "note": "Thesis manuscript completed.",
         "role": "M.Sc. student",
         "institution": "Koç University",
         "bio": [
-          "Hülya uses density functional theory to study electronic, magnetic, and topological properties of quantum materials, particularly kagome materials and transition metal dichalcogenides. Her experimental work spans thin-film growth, materials characterization, optical systems, and superconducting qubit design. She holds a B.Sc. in Physics from Yıldız Technical University."
+          "Hülya uses density functional theory to study electronic, magnetic, and topological properties of quantum materials, particularly kagome materials and transition metal dichalcogenides. Her experimental work spans thin-film growth, materials characterization, optical systems, and superconducting qubit design. She holds a B.Sc. in Physics from Yıldız Technical University. Her research interests also include topological semimetals for spintronic devices."
         ],
         "researchProfile": {
           "label": "MRS profile",
@@ -875,13 +689,12 @@
         "degree": "PhD",
         "program": "Biomedical Sciences and Engineering",
         "period": "",
-        "topic": "Raman biosensors for sepsis detection.",
         "status": "current",
         "role": "Ph.D. candidate",
         "institution": "Koç University",
         "bio": [
           "Aysa studies Raman biosensors for sepsis detection, magnetic nanoparticle synthesis and surface functionalization, and biopolymers for biomedical applications.",
-          "She earned her M.Sc. in Materials Science and Engineering at Istanbul Technical University under Prof. Dr. Duygu Ağaoğulları and her B.Sc. in Biomedical Engineering at Islamic Azad University of Tabriz."
+          "She earned her M.Sc. in Materials Science and Engineering at Istanbul Technical University and her B.Sc. in Biomedical Engineering at Islamic Azad University of Tabriz."
         ],
         "email": "aazmoudeh23@ku.edu.tr"
       },
@@ -890,7 +703,6 @@
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "",
-        "topic": "High-quality-factor bulk acoustic wave resonators for telecommunications.",
         "status": "current",
         "role": "Ph.D. student",
         "institution": "Koç University",
@@ -905,148 +717,33 @@
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "",
-        "topic": "Modeling and design of nonvolatile neural networks using spintronic devices.",
-        "status": "current"
+        "status": "current",
+        "bio": [
+          "Parsa models and designs nonvolatile neural networks built with spintronic devices."
+        ]
       },
       {
         "name": "Hilal Esra Yaldız",
         "degree": "PhD",
         "program": "Electrical and Electronics Engineering",
         "period": "",
-        "topic": "Quantum algorithms and their performance relative to classical benchmarks.",
-        "status": "current"
+        "status": "current",
+        "bio": [
+          "Hilal studies quantum algorithms and compares their performance with classical benchmarks."
+        ]
       },
       {
         "name": "Egemen Acar",
         "degree": "MSc",
         "program": "Materials Science and Engineering",
         "period": "",
-        "topic": "Diamond films for heat management in microelectronics.",
         "status": "current",
         "role": "M.Sc. student",
         "institution": "Koç University",
         "bio": [
-          "Egemen studies heat transport in single-crystal and polycrystalline diamond by combining finite element modeling, microwave plasma chemical vapor deposition (MPCVD), and thermal characterization.",
+          "Egemen studies heat transport in single-crystal and polycrystalline diamond by combining finite element modeling, microwave plasma chemical vapor deposition (MPCVD), and thermal characterization. He studies how diamond films can help manage heat in microelectronics.",
           "He earned his B.Sc. in Materials Science and Nanoengineering at Sabancı University. In Prof. Gözde Özaydın İnce’s Polymer CVD Lab, he worked on initiated and oxidative CVD of polymer films and on stimuli-responsive nanocarriers for drug delivery. At Appsilon Diamond Technologies, he spent more than five years developing single-crystal diamond growth and post-processing methods, including leading R&D and quality control. As Equipment Technologies Supervisor, he now works on new MPCVD reactors."
         ]
-      }
-    ],
-    "supervisedTheses": [
-      {
-        "name": "Soheila Kharratian",
-        "degree": "PhD",
-        "program": "Materials Science and Engineering",
-        "period": "Fall 2016 – Fall 2020",
-        "topic": "Magneto-optical spatial light modulators for visible wavelengths.",
-        "status": "completed",
-        "coadvisor": "Hakan Ürey"
-      },
-      {
-        "name": "Serhat Soyer",
-        "degree": "MSc",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2019 – Spring 2021",
-        "topic": "Hardware and algorithms for indoor positioning using inertial sensors.",
-        "status": "completed"
-      },
-      {
-        "name": "Saeedeh Mokarian Zanjani",
-        "degree": "PhD",
-        "program": "Materials Science and Engineering",
-        "period": "Fall 2017 – Summer 2021",
-        "topic": "All-optical switching and control of magnetization in magnetic insulator thin films.",
-        "status": "completed"
-      },
-      {
-        "name": "Buse Bilgin",
-        "degree": "MSc",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2018 – Summer 2022",
-        "topic": "Raman spectroscopy chips for SARS-CoV-2 detection and clinical validation.",
-        "status": "completed"
-      },
-      {
-        "name": "Hasan Fırat Yıldız",
-        "degree": "MSc",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2018 – Summer 2021",
-        "topic": "Low-power integrated germanium photodetectors.",
-        "status": "completed"
-      },
-      {
-        "name": "Hülya Torun",
-        "degree": "MSc",
-        "program": "Biomedical Engineering",
-        "period": "Fall 2018 – Spring 2021",
-        "topic": "Raman spectroscopy and pathology slides for brain tumor classification.",
-        "status": "completed",
-        "coadvisor": "İhsan Solaroğlu"
-      },
-      {
-        "name": "Gizem Tanrıver",
-        "degree": "MSc",
-        "program": "Data Science and Engineering",
-        "period": "2021",
-        "topic": "Deep learning for detecting oral lesions in early oral cancer diagnosis.",
-        "status": "completed"
-      },
-      {
-        "name": "Arash Mousavi Cheghabouri",
-        "degree": "PhD",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2017 – Spring 2023",
-        "topic": "Micromagnetic modeling of low-power skyrmion devices and logic circuits.",
-        "status": "completed"
-      },
-      {
-        "name": "Rawana Yagan",
-        "degree": "PhD",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Spring 2018 – Spring 2023",
-        "topic": "Chiral and linear spin structures in two-dimensional magnonic systems.",
-        "status": "completed"
-      },
-      {
-        "name": "Ahmad El Zatari",
-        "degree": "MSc",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2022 – Summer 2024",
-        "topic": "Molecular beam epitaxy of doped topological insulators for spintronics and the quantum anomalous Hall effect.",
-        "status": "completed",
-        "source": "https://tezara.org/theses/905071"
-      },
-      {
-        "name": "Buğra Tufan",
-        "degree": "MSc",
-        "program": "Electrical and Electronics Engineering",
-        "period": "Fall 2021 – Summer 2024",
-        "topic": "Low-power designs for photonic field-programmable gate arrays.",
-        "status": "completed"
-      },
-      {
-        "name": "Roya Kavkhani",
-        "degree": "PhD",
-        "program": "Materials Science and Engineering",
-        "period": "Fall 2022 – September 2026",
-        "topic": "Spin textures in bismuth and tin chalcogenides under doping and strain.",
-        "status": "completed"
-      },
-      {
-        "name": "Şahinde Kesgin",
-        "degree": "MSc",
-        "program": "Materials Science and Engineering",
-        "period": "Spring 2023 – September 2026",
-        "topic": "First-principles modeling of vacancy-related quantum emitters in silicon carbide.",
-        "status": "completed"
-      },
-      {
-        "name": "Derya Bektaş",
-        "degree": "MSc",
-        "program": "Materials Science and Engineering",
-        "period": "Spring 2024 – October 2026",
-        "topic": "Design and analysis of an eight-transmon quantum processor.",
-        "status": "current",
-        "note": "Thesis manuscript completed. Listed among current graduate students."
       }
     ],
     "postdocs": [
@@ -1081,7 +778,9 @@
           "title": "Postdoctoral Researcher",
           "institution": "University of Jyväskylä",
           "source": "https://www.jyu.fi/en/people/arash-mousavi-cheghabouri"
-        }
+        },
+        "degree": "PhD",
+        "program": "Electrical and Electronics Engineering"
       },
       {
         "name": "Rawana Yagan",
@@ -1092,7 +791,9 @@
           "title": "Research Associate in Spintronic Computer Devices",
           "institution": "University of Sheffield",
           "source": "https://sheffield.ac.uk/cmbe/people/research-staff/rawana-yagan"
-        }
+        },
+        "degree": "PhD",
+        "program": "Electrical and Electronics Engineering"
       },
       {
         "name": "Aykut Can Önel",
@@ -1123,8 +824,8 @@
         "role": "Postdoctoral researcher",
         "institution": "Koç University",
         "bio": [
-          "Roya designs and fabricates superconducting quantum circuits. She completed her Ph.D. in Materials Science and Engineering at Koç University in September 2026. Her doctoral work used density functional theory to study how doping and strain affect spin textures in tin telluride (SnTe) and bismuth chalcogenides. Her experimental work spans molecular beam epitaxy, thin-film characterization, and the synthesis and characterization of magnetic ceramics and nanoparticles.",
-          "She earned her M.Sc. and B.Sc. in Materials Science and Engineering, specializing in ceramics, at the University of Tabriz. Her master’s thesis examined the magnetic properties of sintered aluminum-doped magnesium–manganese ferrite prepared by a sol-gel method. Her undergraduate thesis explored diopside for bone regeneration and controlled drug delivery."
+          "Roya designs and fabricates superconducting quantum circuits. She completed her Ph.D. in Materials Science and Engineering at Koç University in September 2026. Her experimental work spans molecular beam epitaxy, thin-film characterization, and the synthesis and characterization of magnetic ceramics and nanoparticles.",
+          "She earned her M.Sc. and B.Sc. in Materials Science and Engineering, specializing in ceramics, at the University of Tabriz."
         ],
         "currentPosition": {
           "title": "Postdoctoral Researcher",
@@ -1140,7 +841,7 @@
         "role": "Research engineer",
         "institution": "Koç University",
         "bio": [
-          "Ahmad works with Assoc. Prof. Dr. Mehmet Cengiz Onbaşlı on 2D nanomaterials, from deposition through device fabrication. He earned his B.Sc. and M.Sc. in Electrical and Electronics Engineering at Koç University. Under Onbaşlı’s supervision, his master’s research focused on the molecular beam epitaxy and characterization of doped topological insulators for spintronics and quantum anomalous Hall effect applications."
+          "Ahmad works with Assoc. Prof. Dr. Mehmet Cengiz Onbaşlı on 2D nanomaterials, from deposition through device fabrication. He earned his B.Sc. and M.Sc. in Electrical and Electronics Engineering at Koç University."
         ]
       }
     ],
@@ -1191,6 +892,89 @@
           "He is pursuing a double major in Electrical and Electronics Engineering and Physics at Koç University, with a Computational Physics track. His broader interests include unconventional computing, quantum computing, and magnetoacoustics in magnetic thin-film heterostructures."
         ]
       }
+    ],
+    "alumni": [
+      {
+        "name": "Soheila Kharratian",
+        "degree": "PhD",
+        "program": "Materials Science and Engineering",
+        "period": "Fall 2016 – Fall 2020",
+        "bio": [
+          "Soheila studied magneto-optical materials for spatial light modulators that operate at visible wavelengths."
+        ]
+      },
+      {
+        "name": "Serhat Soyer",
+        "degree": "MSc",
+        "program": "Electrical and Electronics Engineering",
+        "period": "Fall 2019 – Spring 2021",
+        "bio": [
+          "Serhat studied how to determine indoor position using inertial sensors, working on both the sensing hardware and the positioning algorithms."
+        ]
+      },
+      {
+        "name": "Saeedeh Mokarian Zanjani",
+        "degree": "PhD",
+        "program": "Materials Science and Engineering",
+        "period": "Fall 2017 – Summer 2021",
+        "bio": [
+          "Saeedeh studied how light can switch and control magnetization in thin films made from magnetic insulators."
+        ]
+      },
+      {
+        "name": "Buse Bilgin",
+        "degree": "MSc",
+        "program": "Electrical and Electronics Engineering",
+        "period": "Fall 2018 – Summer 2022",
+        "bio": [
+          "Buse studied the use of Raman spectroscopy chips to detect SARS-CoV-2 and evaluated their performance in clinical samples."
+        ]
+      },
+      {
+        "name": "Hasan Fırat Yıldız",
+        "degree": "MSc",
+        "program": "Electrical and Electronics Engineering",
+        "period": "Fall 2018 – Summer 2021",
+        "bio": [
+          "Hasan studied how to reduce power consumption in integrated germanium photodetectors."
+        ]
+      },
+      {
+        "name": "Hülya Torun",
+        "degree": "MSc",
+        "program": "Biomedical Engineering",
+        "period": "Fall 2018 – Spring 2021",
+        "bio": [
+          "Hülya studied how Raman spectroscopy could help classify brain tumors using pathology slides."
+        ]
+      },
+      {
+        "name": "Gizem Tanrıver",
+        "degree": "MSc",
+        "program": "Data Science and Engineering",
+        "period": "2021",
+        "bio": [
+          "Gizem studied how deep learning can identify oral lesions to support early detection of oral cancer."
+        ]
+      },
+      {
+        "name": "Buğra Tufan",
+        "degree": "MSc",
+        "program": "Electrical and Electronics Engineering",
+        "period": "Fall 2021 – Summer 2024",
+        "bio": [
+          "Buğra studied how to reduce power consumption in photonic field-programmable gate arrays."
+        ]
+      },
+      {
+        "name": "Şahinde Kesgin",
+        "degree": "MSc",
+        "program": "Materials Science and Engineering",
+        "period": "Spring 2023 – September 2026",
+        "bio": [
+          "Şahinde used first-principles calculations to study how vacancies in silicon carbide can act as quantum emitters."
+        ]
+      }
     ]
   },
   "resume": {
@@ -1229,7 +1013,7 @@
           {
             "period": "2015",
             "label": "PhD in Materials Science and Engineering",
-            "detail": "Massachusetts Institute of Technology. Doctoral research in Caroline A. Ross’s Magnetic Materials and Devices Group."
+            "detail": "Massachusetts Institute of Technology."
           },
           {
             "period": "2010",

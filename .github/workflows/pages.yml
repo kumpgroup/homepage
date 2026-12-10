@@ -1,0 +1,85 @@
+name: Check and publish KUMP
+
+on:
+  push:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    name: Check Windows edition
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild the website for the executable
+        run: python tools/build.py
+      - name: Verify the packaged website
+        shell: powershell
+        run: |
+          $publishedHome = & .\windows\KUMP-Website.exe --prepare-only | Out-String
+          if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $publishedHome.Trim() -PathType Leaf)) {
+            throw 'The committed executable could not open its bundled site.'
+          }
+          .\tools\build-windows.ps1
+          $rebuiltHome = & .\windows\KUMP-Website.exe --prepare-only | Out-String
+          if ($LASTEXITCODE -ne 0 -or $publishedHome.Trim() -ne $rebuiltHome.Trim()) {
+            throw 'Rebuild the Windows edition to match the current site.'
+          }
+
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - name: Read Pages settings
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: pages
+        uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build the static site
+        run: python tools/build.py
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path || '' }}
+      - name: Check internal links and assets
+        run: python tools/check.py
+      - name: Upload the site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [build, windows]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

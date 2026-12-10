@@ -148,7 +148,7 @@ def main():
     settings = data["settings"]
     descriptions = {
         "home": settings["aboutBody"], "research": "Research areas and methods at KUMP.",
-        "projects": "Ongoing and completed funded projects at KUMP, with sponsors, research aims and funding details.",
+        "projects": "Explore the group's ongoing and completed research projects, their sponsors and their research aims.",
         "people": "Meet KUMP’s principal investigator, postdoctoral researchers, research staff, graduate and undergraduate researchers, and alumni.",
         "facilities": "Laboratory and computational methods used in KUMP research.",
         "news": "Publications, projects and news from KUMP.", "about": settings["aboutBody"],
@@ -159,7 +159,7 @@ def main():
     pages.extend((key, "", label, descriptions[key]) for key, label in NAV)
     for section, field in (("research", "areas"), ("projects", "projects")):
         pages.extend((section, item["id"], item["title"], item["description"]) for item in data[field])
-    pages.append(("projects", "funding", "Funding", "Sponsors, award periods and funding for ongoing and completed projects."))
+    pages.append(("projects", "funding", "Funding", "Sponsors, programmes and award periods for ongoing and completed research projects."))
     pages.append(("people", settings["principalInvestigator"], data["resume"]["name"] + " · Brief résumé", data["resume"]["intro"]))
     pages.append(("404", "", "Page not found", descriptions["404"]))
     for section, slug, title, description in pages:

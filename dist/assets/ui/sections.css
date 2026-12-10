@@ -209,9 +209,6 @@
 .ks-member-degree { display: inline-block; font-size: .87rem; color: var(--ks-second); margin-top: .28rem; }
 .ks .ks-member-period { font-size: .82rem; font-variant-numeric: tabular-nums; margin-top: .27rem; font-weight: 650; color: var(--ks-teal); }
 .ks .ks-member-topic > p { color: var(--ks-ink); font-size: 1rem; line-height: 1.6; }
-.ks .ks-member-topic > .ks-member-note { margin-top: .3rem; color: var(--ks-second); font-size: .9rem; }
-.ks-member-topic .ks-links { margin-top: .45rem; }
-.ks-member-topic .ks-links:empty { display: none; }
 .ks-member-row > div:first-child > .ks-links { margin-top: .55rem; gap: .25rem 1rem; overflow-wrap: anywhere; }
 .ks-member-topic > p + p { margin-top: .75rem; }
 .ks-member-topic .ks-appointment strong { display: block; font-size: .85rem; color: var(--ks-second); }
@@ -253,5 +250,3 @@
   .ks-member-degree + .ks-member-period::before { content: " · "; }
   .ks-resume-block li { flex-direction: column-reverse; }
 }
-
-.ks .ks-thesis-summary { margin: .6rem 0 1rem; color: var(--ks-second); }
