@@ -88,7 +88,7 @@ def home(data, papers):
       <div class="k-cards">{''.join(cards)}</div></div></section>
     <section class="k-home-section k-pubsection"><div class="k-wrap k-pubgrid"><div class="k-feature">
       <h2>Selected papers</h2><p>Explore journal articles, proceedings, talks and posters by subject or collaborator.</p>
-      <a class="k-inline" href="publications/">Browse all {len(papers)} CV entries</a></div><div>{''.join(pub_rows)}</div></div></section>
+      <a class="k-inline" href="publications/">Browse all {len(papers)} entries</a></div><div>{''.join(pub_rows)}</div></div></section>
     <section class="k-home-section"><div class="k-wrap"><div class="k-home-head"><h2>Lab news</h2>
       <a class="k-inline" href="news/">All news</a></div>{''.join(news_rows)}</div></section>"""
 
@@ -117,35 +117,22 @@ def shell(section, title, description, root, body, settings):
 """
 
 
-def related_publications(papers):
-    if not papers:
-        return ""
-    rows = []
-    for paper in papers:
-        rows.append(f"""<li><a href="{h(paper['url'])}">{h(paper['title'])}</a><br>
-        {h(', '.join(paper['authors']))}<br><cite>{h(paper['venue'])}</cite> · {h(paper['year'])}</li>""")
-    return f"""<details class="k-extra-publications"><summary>Related publications outside the numbered CV lists ({len(papers)})</summary>
-    <ul>{''.join(rows)}</ul></details>"""
-
-
 def main():
     def read(name):
         return json.loads((BASE / "data" / name).read_text(encoding="utf-8"))
-    data, papers = read("site.json"), read("papers.json")
+    data = read("site.json")
     data["memberProfiles"] = read("member-profiles.json")
+    paper_files = ["papers.json", "additional-papers.json", "scholar-papers.json"]
+    papers = [paper for file in paper_files for paper in read(file)]
+    cli_files = [paper_files[0], "profiles.json", *paper_files[1:]]
     output = subprocess.run(
-        ["node", str(BASE / "assets/ui/publications.js"), str(BASE / "data/papers.json"), str(BASE / "data/profiles.json")],
+        ["node", str(BASE / "assets/ui/publications.js"), *(str(BASE / "data" / name) for name in cli_files)],
         check=True, capture_output=True, text=True, encoding="utf-8",
     ).stdout
-    scientific = [p for p in papers if p["collection"] == "journal"]
-    conferences = sum(p["collection"] == "conference" for p in papers)
-    articles = sum(p["type"] == "Journal article" for p in scientific)
-    proceedings = sum(p["type"] == "Conference paper" for p in scientific)
-    publication_page = f"""<header class="k-pubhead"><div class="k-wrap"><h1>Publications</h1>
-    <p>The November 2026 CV lists {len(scientific)} scientific publications ({articles} journal articles and {proceedings} proceedings papers)
-    and {conferences} conference contributions. Browse by subject or select a collaborator to see their shared work.</p>
-    {related_publications(read("additional-papers.json"))}</div></header>{output}"""
     settings = data["settings"]
+    publication_page = f"""<header class="k-pubhead"><div class="k-wrap"><h1>Publications</h1>
+    <p>Explore Mehmet Cengiz Onbaşlı’s publications and conference contributions. Numbered entries follow the November 2026 CV.</p>
+    <a class="k-inline" href="{h(settings['scholar'])}">Mehmet Cengiz Onbaşlı on Google Scholar</a></div></header>{output}"""
     descriptions = {
         "home": settings["aboutBody"], "research": "Research areas and methods at KUMP.",
         "projects": "Explore the group's ongoing and completed research projects, their sponsors and their research aims.",

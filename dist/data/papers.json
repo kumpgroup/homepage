@@ -2648,12 +2648,12 @@
     "collection": "conference",
     "title": "Molecular Beam Epitaxy of Doped Topological Insulators for Quantum Anomalous Hall Effect Applications",
     "authors": [
-      "E. Zahrabi",
-      "A. C. Önel",
-      "A. El Zatari",
-      "R. Kavkhani",
-      "K. Anar",
-      "F. Katmis",
+      "Ebrahim Zahrabi",
+      "Aykut Can Önel",
+      "Ahmad El Zatari",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ferhat Katmis",
       "Mehmet Cengiz Onbaşlı"
     ],
     "year": 2024,
@@ -2932,21 +2932,25 @@
     "collection": "conference",
     "title": "Seed-Layer-Induced Stabilization of Hexagonal Kagome FeGe via Molecular Beam Epitaxy: Experimental and Theoretical Insights",
     "authors": [
-      "Mehmet Cengiz Onbaşlı",
-      "Ahmad Al Zatari",
-      "Aykut Önel",
+      "Ahmad El Zatari",
+      "Aykut Can Önel",
       "Ebrahim Zahrabi",
       "Rawana Yagan",
       "Roya Kavkhani",
       "Kerem Anar",
       "Ferhat Katmis",
-      "Berna Akgenç Hanedar"
+      "Berna Akgenç Hanedar",
+      "Mehmet Cengiz Onbaşlı"
     ],
     "year": 2025,
     "venue": "MRS Fall Meeting, Boston, MA, USA · 1 December 2025",
     "subject": "Quantum materials & thin films",
     "type": "Conference presentation",
-    "url": "https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2025-mrs-fall-meeting/2025-mrs-fall-meeting-4379788"
+    "url": "https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2025-mrs-fall-meeting/2025-mrs-fall-meeting-4379788",
+    "relatedSource": {
+      "label": "MRS abstract book, MQ03.02.06",
+      "url": "https://www.mrs.org/docs/default-source/meetings-events/fall-meetings/2025/2025-mrs-fall-meeting-program.pdf#page=1135"
+    }
   },
   {
     "id": "conference-84",
@@ -2994,13 +2998,13 @@
     "title": "EPM project QuAHMET: State of the art, and the path forward",
     "authors": [
       "Snorre Braathen Kjeldby",
-      "Susmit Kumar",
+      "Susmi Kumar",
       "Jan Kučera",
       "Martina Marzano",
       "Luca Callegaro",
       "Mattias Kruskopf",
       "Hansjörg Scherer",
-      "Özgür Bozat",
+      "Ozgur Bozat",
       "Ayşe Gökçe Özbay",
       "Kajetan Fijalkowski",
       "Charles Gould",
@@ -3014,17 +3018,22 @@
       "Sayani Majumdar",
       "Thorsten Hesjedal",
       "Giuseppe Maruccio",
-      "Nobu-Hisa Kaneko",
+      "Nobu Kaneko",
       "Frédéric Overney",
       "Johannes Hoffmann",
       "Floris Braakman",
       "Martino Poggio"
     ],
     "year": 2026,
-    "venue": "2026 Conference on Precision Electromagnetic Measurements (CPEM), Madrid, Spain · IEEE, pp. 700–701",
+    "venue": "2026 Conference on Precision Electromagnetic Measurements (CPEM), Madrid, Spain",
     "subject": "Quantum materials & thin films",
     "type": "Conference paper",
-    "url": "https://publica.ptb.de/resources/show/55862"
+    "url": "https://doi.org/10.1109/CPEM68396.2026.11756077",
+    "pages": "1–2",
+    "relatedSource": {
+      "label": "Conference digest, pp. 700–701",
+      "url": "https://publica.ptb.de/resources/show/55862"
+    }
   },
   {
     "id": "conference-87",
@@ -3048,20 +3057,29 @@
     "id": "conference-88",
     "cvNumber": 88,
     "collection": "conference",
-    "title": "Van der Waals Gap Engineering and Phase Stabilization in Sb Doped Bi2Te3 Thin Films Grown by Molecular Beam Epitaxy",
+    "title": "Van der Waals Gap Engineering and Phase Stabilization in Sb-Doped Bi₂Te₃ Thin Films Grown by Molecular Beam Epitaxy",
     "authors": [
+      "Ebrahim Zahrabi",
+      "Aykut Can Önel",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ahmad El Zatari",
+      "Arooba Maryyam",
+      "Hülya Gürçay",
+      "Berna Akgenç Hanedar",
+      "Ferhat Katmis",
       "Mehmet Cengiz Onbaşlı"
     ],
-    "year": 2026,
-    "venue": "MRS Fall Meeting, Boston, MA, USA · December 2026",
+    "year": 2025,
+    "venue": "MRS Fall Meeting, Boston, MA, USA · MQ03.04.03 · 2 December 2025",
     "subject": "Quantum materials & thin films",
-    "type": "Conference contribution",
-    "note": "The CV lists 2026. The same title appears in the 2025 MRS program. The 2026 appearance is unconfirmed.",
-    "authorsTruncated": true,
+    "type": "Conference presentation",
+    "note": "The CV gives 2026. The MRS programme records this presentation on 2 December 2025.",
     "relatedSource": {
       "label": "2025 MRS Fall Meeting program (PDF)",
       "url": "https://www.mrs.org/docs/default-source/meetings-events/fall-meetings/2025/2025-mrs-fall-meeting-program.pdf?sfvrsn=f3ebdccd_1"
-    }
+    },
+    "url": "https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2025-mrs-fall-meeting/2025-mrs-fall-meeting-4379281"
   },
   {
     "id": "conference-89",

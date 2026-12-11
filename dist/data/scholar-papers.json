@@ -1,0 +1,391 @@
+[
+  {
+    "id": "scholar-arxiv-2611-12280",
+    "title": "Calibration-free quantum thermometry with strain-swept two-level defects",
+    "authors": [
+      "Asghar Ullah",
+      "Özgür E. Müstecaplıoğlu",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "subject": "Quantum materials & thin films",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2611.12280",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-arxiv-2611-17522",
+    "title": "Finite-time spectral enhancement of transient quantum thermometry",
+    "authors": [
+      "M. Tahir Naseem",
+      "Asghar Ullah",
+      "Özgür E. Müstecaplıoğlu",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "subject": "Quantum materials & thin films",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2611.17522",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-arxiv-2601-02068",
+    "title": "Predictive Design of Defect States in Hexagonal Boron Nitride for Telecommunication-Band Quantum Emission",
+    "authors": [
+      "Kerem Anar",
+      "Berna Akgenç Hanedar",
+      "Roya Kavkhani",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "subject": "Quantum materials & thin films",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2601.02068",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-arxiv-2611-38274",
+    "title": "Structure Matters: Differentially Private Spectral Statistics for ECG Time Series",
+    "authors": [
+      "Reza Saadi",
+      "Erfan Salavati",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "subject": "Computing & engineering",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2611.38274",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-10-1063-5-0283742",
+    "title": "Evaluation of exchange stiffness constant in iron garnet film using micromagnetic simulation",
+    "authors": [
+      "Takumi Koguchi",
+      "Toshiaki Watanabe",
+      "Hibiki Miyashita",
+      "Kazushi Ishiyama",
+      "Yuichi Nakamura",
+      "Mitsuteru Inoue",
+      "Mehmet Cengiz Onbaşlı",
+      "Taichi Goto"
+    ],
+    "year": 2025,
+    "venue": "Applied Physics Letters",
+    "subject": "Spintronics & magnonics",
+    "type": "Journal article",
+    "url": "https://doi.org/10.1063/5.0283742",
+    "collection": "journal",
+    "volume": "127",
+    "issue": "10"
+  },
+  {
+    "id": "scholar-aps-2025-n49-5",
+    "title": "Impact of Point Defects on the Photoluminescence Line Shapes and Raman Properties of 2D h-BN from Density Functional Theory Calculations",
+    "authors": [
+      "Berna Akgenç Hanedar",
+      "Kerem Anar",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "APS Global Physics Summit · N49.5",
+    "subject": "Photonics & optoelectronics",
+    "type": "Conference presentation",
+    "url": "https://meetings-archive.aps.org/smt/2025/mar-n49/5/",
+    "collection": "conference"
+  },
+  {
+    "id": "scholar-arxiv-2503-12952",
+    "title": "Performance Analysis and Industry Deployment of Post-Quantum Cryptography Algorithms",
+    "authors": [
+      "Elif Dicle Demir",
+      "Buse Bilgin",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "subject": "Computing & engineering",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2503.12952",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-aps-2025-r00-465",
+    "title": "Scalable Universal Digital Functionality in Low-Power Skyrmion Logic Circuits",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Arash Mousavi Cheghabouri",
+      "Rawana Yagan",
+      "Ahmet Bahadır Trabzon"
+    ],
+    "year": 2025,
+    "venue": "APS Global Physics Summit · R00.465",
+    "subject": "Spintronics & magnonics",
+    "type": "Conference poster",
+    "url": "https://meetings-archive.aps.org/smt/2025/mar-r00/465/",
+    "collection": "conference"
+  },
+  {
+    "id": "scholar-bipm-2025-ohm",
+    "title": "Towards an easier realisation of the ohm with the quantum anomalous Hall effect",
+    "authors": [
+      "Martina Marzano",
+      "Luca Callegaro",
+      "Juan Medved",
+      "Charles Gould",
+      "Johannes Hoffmann",
+      "Nathaniel Huang",
+      "Nobu-Hisa Kaneko",
+      "Jan Kučera",
+      "Mehmet Cengiz Onbaşlı",
+      "Ayşe Gökçe Özbay",
+      "Hansjörg Scherer",
+      "Susmit Kumar"
+    ],
+    "year": 2025,
+    "venue": "150th Anniversary of the Metre Convention · Scientific Symposium",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference poster",
+    "url": "https://www.bipm.org/fr/-/2025-09-18-bipm150-poster-session-electrical-metrology-with-quantum-anomalous-hall-effect-1",
+    "collection": "conference"
+  },
+  {
+    "id": "scholar-aps-2025-t53-2",
+    "title": "Universal Low Power-Driven Logic Gates Based on Synthetic Antiferromagnetic Skyrmions",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Rawana Yagan",
+      "Arash Mousavi Cheghabouri",
+      "Ahmet Bahadır Trabzon"
+    ],
+    "year": 2025,
+    "venue": "APS Global Physics Summit · T53.2",
+    "subject": "Spintronics & magnonics",
+    "type": "Conference presentation",
+    "url": "https://meetings-archive.aps.org/smt/2025/mar-t53/2/",
+    "collection": "conference"
+  },
+  {
+    "id": "scholar-10-1201-9781003197492-17",
+    "title": "Theory and Modeling of Spintronics of Nanomagnets",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Ahmet Avşar",
+      "Saeedeh Mokarian Zanjani",
+      "Arash Mousavi Cheghabouri",
+      "Ferhat Katmis"
+    ],
+    "year": 2022,
+    "venue": "Fundamentals of Low Dimensional Magnets",
+    "subject": "Spintronics & magnonics",
+    "type": "Book chapter",
+    "url": "https://doi.org/10.1201/9781003197492-17",
+    "collection": "journal",
+    "pages": "325-342"
+  },
+  {
+    "id": "scholar-10-1007-978-3-319-44680-6-101",
+    "title": "Design and Modeling of High-Strength, High-Transmission Auto Glass with High Sound Transmission Loss",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2020,
+    "venue": "Handbook of Materials Modeling",
+    "subject": "Glass science & engineering",
+    "type": "Book chapter",
+    "url": "https://doi.org/10.1007/978-3-319-44680-6_101",
+    "collection": "journal",
+    "pages": "2091-2108"
+  },
+  {
+    "id": "scholar-10-1007-978-3-319-44680-6-100",
+    "title": "Mechanical and Compositional Design of High-Strength Corning Gorilla® Glass",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Adama Tandia",
+      "John C. Mauro"
+    ],
+    "year": 2020,
+    "venue": "Handbook of Materials Modeling",
+    "subject": "Glass science & engineering",
+    "type": "Book chapter",
+    "url": "https://doi.org/10.1007/978-3-319-44680-6_100",
+    "collection": "journal",
+    "pages": "1997-2019"
+  },
+  {
+    "id": "scholar-10-1007-978-3-319-44680-6-99",
+    "title": "Modeling of Glasses: An Overview",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "John C. Mauro"
+    ],
+    "year": 2020,
+    "venue": "Handbook of Materials Modeling",
+    "subject": "Glass science & engineering",
+    "type": "Book chapter",
+    "url": "https://doi.org/10.1007/978-3-319-44680-6_99",
+    "collection": "journal",
+    "pages": "1977-1995",
+    "relatedSource": {
+      "label": "Earlier edition on glass relaxation",
+      "url": "https://doi.org/10.1007/978-3-319-50257-1_99-2"
+    }
+  },
+  {
+    "id": "scholar-arxiv-2004-12243",
+    "title": "Pulse-assisted magnetization switching in magnetic nanowires at picosecond and nanosecond timescales with low energy",
+    "authors": [
+      "Furkan Şahbaz",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2020,
+    "venue": "arXiv",
+    "subject": "Spintronics & magnonics",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2004.12243",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-arxiv-2005-03493",
+    "title": "Ultrafast All Optical Magnetization Control for Broadband Terahertz Spin Wave Generation",
+    "authors": [
+      "Saeedeh Mokarian Zanjani",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2020,
+    "venue": "arXiv",
+    "subject": "Spintronics & magnonics",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/2005.03493",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-10-1007-978-3-319-93728-1-33",
+    "title": "Machine Learning for Glass Modeling",
+    "authors": [
+      "Adama Tandia",
+      "Mehmet Cengiz Onbaşlı",
+      "John C. Mauro"
+    ],
+    "year": 2019,
+    "venue": "Springer Handbook of Glass",
+    "subject": "Glass science & engineering",
+    "type": "Book chapter",
+    "url": "https://doi.org/10.1007/978-3-319-93728-1_33",
+    "collection": "journal",
+    "pages": "1157-1192"
+  },
+  {
+    "id": "scholar-izmir-2019-spin-wave",
+    "title": "Spin-dalga elektroniği için tümleşik malzeme ve bileşenler",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2019,
+    "venue": "8. Yoğun Madde Fiziği İzmir Toplantısı · Ç6",
+    "subject": "Spintronics & magnonics",
+    "type": "Conference presentation",
+    "url": "https://ymf.iyte.edu.tr/wp-content/uploads/sites/266/2021/08/YMF-2019-PROGRAM.pdf#page=1",
+    "collection": "conference"
+  },
+  {
+    "id": "scholar-arxiv-1803-09689",
+    "title": "Flow From Motion: A Deep Learning Approach",
+    "authors": [
+      "Cem Eteke",
+      "Hayati Havlucu",
+      "Nisa İrem Kırbaç",
+      "Mehmet Cengiz Onbaşlı",
+      "Aykut Coşkun",
+      "Terry Eskenazi",
+      "Oğuzhan Özcan",
+      "Barış Akgün"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "subject": "Computing & engineering",
+    "type": "Preprint",
+    "url": "https://arxiv.org/abs/1803.09689",
+    "collection": "journal"
+  },
+  {
+    "id": "scholar-10-1145-3196709-3196807",
+    "title": "Flow State Feedback Through Sports Wearables: A Case Study on Tennis",
+    "authors": [
+      "Hayati Havlucu",
+      "Terry Eskenazi",
+      "Bariş Akgün",
+      "Mehmet Cengiz Onbaşlı",
+      "Aykut Coşkun",
+      "Oğuzhan Özcan"
+    ],
+    "year": 2018,
+    "venue": "Proceedings of the 2018 Designing Interactive Systems Conference",
+    "subject": "Computing & engineering",
+    "type": "Conference paper",
+    "url": "https://doi.org/10.1145/3196709.3196807",
+    "collection": "journal",
+    "pages": "1025-1039"
+  },
+  {
+    "id": "scholar-10-1145-3170427-3188676",
+    "title": "Snowflakes: A Design Speculation for a Modular Prototyping Tool for Rapidly Designing Smart Wearables",
+    "authors": [
+      "Selin İnsel",
+      "Oğuz Turan Buruk",
+      "Mehmet Cengiz Onbaşlı",
+      "Oğuzhan Özcan"
+    ],
+    "year": 2018,
+    "venue": "Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "subject": "Computing & engineering",
+    "type": "Conference abstract",
+    "url": "https://doi.org/10.1145/3170427.3188676",
+    "collection": "conference",
+    "pages": "1-6"
+  },
+  {
+    "id": "scholar-10-1117-12-2209658",
+    "title": "Monolithic on-chip nonreciprocal photonics based on magneto-optical thin films",
+    "authors": [
+      "Juejun Hu",
+      "Xue Yin Sun",
+      "Qingyang Du",
+      "Mehmet Cengiz Onbaşlı",
+      "Caroline A. Ross"
+    ],
+    "year": 2016,
+    "venue": "Integrated Optics: Devices, Materials, and Technologies XX",
+    "subject": "Photonics & optoelectronics",
+    "type": "Conference paper",
+    "url": "https://doi.org/10.1117/12.2209658",
+    "collection": "journal",
+    "volume": "9750",
+    "pages": "97500W"
+  },
+  {
+    "id": "scholar-aps-2016-p18-2",
+    "title": "Spin Hall Control of Magnetization in a Perpendicularly-Magnetized Magnetic Insulator",
+    "authors": [
+      "Chi-Feng Pai",
+      "Andy Quindeau",
+      "Astera Tang",
+      "Mehmet Cengiz Onbaşlı",
+      "Maxwell Mann",
+      "Lucas Caretta",
+      "Caroline A. Ross",
+      "Geoffrey Beach"
+    ],
+    "year": 2016,
+    "venue": "APS March Meeting · P18.2",
+    "subject": "Spintronics & magnonics",
+    "type": "Conference presentation",
+    "url": "https://meetings-archive.aps.org/mar/2016/p18/2",
+    "collection": "conference"
+  }
+]

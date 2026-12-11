@@ -11,7 +11,8 @@
     "venue": "Physical Chemistry Chemical Physics",
     "subject": "Spintronics & magnonics",
     "type": "Journal article",
-    "url": "https://doi.org/10.1039/D5CP01730K"
+    "url": "https://doi.org/10.1039/D5CP01730K",
+    "collection": "journal"
   },
   {
     "id": "p084",
@@ -36,6 +37,112 @@
     "subject": "Quantum materials & thin films",
     "type": "Journal article",
     "url": "https://doi.org/10.1016/j.measen.2024.101437",
-    "conferenceUrl": "https://doi.org/10.1109/CPEM61406.2024.10645997"
+    "conferenceUrl": "https://doi.org/10.1109/CPEM61406.2024.10645997",
+    "collection": "journal"
+  },
+  {
+    "id": "mrs-2024-qt03-03-01",
+    "title": "Molecular Beam Epitaxy of Doped Topological Insulators for Spintronics and Quantum Anomalous Hall Effect Applications",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Ebrahim Zahrabi",
+      "Ahmad El Zatari",
+      "Aykut Can Önel",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ferhat Katmis"
+    ],
+    "year": 2024,
+    "venue": "MRS Fall Meeting, Boston, MA, USA · QT03.03.01 · 2 December 2024",
+    "collection": "conference",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference presentation",
+    "url": "https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2024-fall-meeting/2024-fall-meeting-4152032"
+  },
+  {
+    "id": "nanotr-19-sb-doped-films",
+    "title": "Phase Stabilization and Structural Ordering Control in van der Waals Layered Sb-Doped Bi₂Te₃ Thin Films Grown by Molecular Beam Epitaxy",
+    "authors": [
+      "Ebrahim Zahrabi",
+      "Aykut Can Önel",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ahmad El Zatari",
+      "Arooba Maryyam",
+      "Hülya Gürçay",
+      "Berna Akgenç Hanedar",
+      "Ferhat Katmis",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "NanoTR-19, Ankara, Türkiye · oral presentation · abstract 447 · 27 August 2025",
+    "collection": "conference",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference presentation",
+    "url": "https://zenodo.org/records/20817678/files/Ankush%20Sontakke_2025_1_book%20of%20abstracts.pdf#page=98"
+  },
+  {
+    "id": "nanotr-19-kagome-fege",
+    "title": "Experimental and Theoretical Insights on Seed-Layer-Driven Stabilization of Hexagonal Kagome FeGe via Molecular Beam Epitaxy",
+    "authors": [
+      "Ahmad El Zatari",
+      "Aykut Can Önel",
+      "Ebrahim Zahrabi",
+      "Rawana Yagan",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ferhat Katmis",
+      "Berna Akgenç Hanedar",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "NanoTR-19, Ankara, Türkiye · oral presentation · abstract 439 · 27 August 2025",
+    "collection": "conference",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference presentation",
+    "url": "https://zenodo.org/records/20817678/files/Ankush%20Sontakke_2025_1_book%20of%20abstracts.pdf#page=99"
+  },
+  {
+    "id": "fotonik-2025-p3",
+    "title": "TI Growth and Characterization for Single Photon Detector Devices",
+    "authors": [
+      "Mehmet Cengiz Onbaşlı",
+      "Ebrahim Zahrabi",
+      "Aykut Can Önel",
+      "Roya Kavkhani",
+      "Kerem Anar",
+      "Ahmad El Zatari",
+      "Arooba Maryyam",
+      "Hülya Gürçay",
+      "Berna Akgenç Hanedar",
+      "Ferhat Katmis"
+    ],
+    "year": 2025,
+    "venue": "FOTONİK 2025, Koç University, Istanbul, Türkiye · poster P-3 · 12 September 2025",
+    "collection": "conference",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference poster",
+    "url": "https://www.fotonikcalistay.com/wp-content/uploads/2026/02/FOTONIK2025kitapcigi-online-icin-r1.pdf#page=27"
+  },
+  {
+    "id": "fotonik-2025-p79",
+    "title": "Experimental and Theoretical Insights on Seed-Layer-Driven Stabilization of Hexagonal Kagome FeGe via Molecular Beam Epitaxy",
+    "authors": [
+      "Ahmad El Zatari",
+      "Aykut Can Önel",
+      "Ebrahim Zahrabi",
+      "Kerem Anar",
+      "Roya Kavkhani",
+      "Hülya Gürçay",
+      "Berna Akgenç Hanedar",
+      "Ferhat Katmis",
+      "Mehmet Cengiz Onbaşlı"
+    ],
+    "year": 2025,
+    "venue": "FOTONİK 2025, Koç University, Istanbul, Türkiye · poster P-79 · 12 September 2025",
+    "collection": "conference",
+    "subject": "Quantum materials & thin films",
+    "type": "Conference poster",
+    "url": "https://www.fotonikcalistay.com/wp-content/uploads/2026/02/FOTONIK2025kitapcigi-online-icin-r1.pdf#page=103"
   }
 ]

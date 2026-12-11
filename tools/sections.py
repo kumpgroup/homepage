@@ -172,10 +172,13 @@ def group_rows(group, label, records, member_profiles, root):
                 category = ""
         research = item.get("researchProfile", {})
         email = item.get("email")
+        collaborator = item.get("publicationProfile")
         contacts = inline_links([
             link("mailto:" + email, email) if email else "",
             *social_links(profile),
             ext(research.get("url"), research.get("label")),
+            link(route(root, "publications") + "?" + urlencode({"collaborator": collaborator}),
+                 "Works with Mehmet Cengiz Onbaşlı") if collaborator else "",
         ])
         membership = f'<span class="ks-member-degree">{h(category)}</span>' if category else ""
         date = f'<p class="ks-member-period">{h(item["period"])}</p>' if item.get("period") else ""

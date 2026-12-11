@@ -30,6 +30,29 @@
     } catch { return ''; }
   }
 
+  function sharedWorkSummary(entries) {
+    const groups = [
+      ['published paper', 'published papers', p => ['Journal article', 'Conference paper', 'Proceedings paper', 'Conference proceedings paper'].includes(p.type)],
+      ['preprint', 'preprints', p => p.type === 'Preprint'],
+      ['presentation', 'presentations', p => p.type === 'Conference presentation'],
+      ['poster', 'posters', p => p.type === 'Conference poster'],
+      ['conference abstract', 'conference abstracts', p => p.type === 'Conference abstract'],
+      ['other conference contribution', 'other conference contributions', p => p.collection === 'conference'],
+      ['other work', 'other works', () => true]
+    ];
+    const counted = new Set();
+    const labels = [];
+    for (const [one, many, matches] of groups) {
+      const previousCount = counted.size;
+      for (const entry of entries) {
+        if (matches(entry)) counted.add(entry.workId);
+      }
+      const count = counted.size - previousCount;
+      if (count || !labels.length) labels.push(countLabel(count, one, many));
+    }
+    return labels.join(' · ');
+  }
+
   function catalogue(papers, profiles) {
     const piKeys = new Set(piAliases.map(key));
     const byId = new Map();
@@ -44,7 +67,7 @@
       const citationLabel = [collectionNames[source.collection], source.cvNumber].filter(Boolean).join(' ');
       byId.set(id, {
         ...source, id, workId, authors, subject, authorKeys, includesPI: [...authorKeys].some(name => piKeys.has(name)),
-        text: searchText([source.title, authors.join(' '), source.venue, source.year, subject, source.type, citationLabel].join(' '))
+        text: searchText([source.title, authors.join(' '), source.venue, source.year, subject, source.type, citationLabel, source.url].join(' '))
       });
     }
     const all = [...byId.values()].sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0) || String(a.title || '').localeCompare(String(b.title || ''), 'en') || a.id.localeCompare(b.id));
@@ -67,7 +90,7 @@
         if (workIds.has(entry.workId)) entry.text += ' ' + searchableNames;
       }
       profileNames.add(id);
-      people.push({ ...profile, id, workIds });
+      people.push({ ...profile, id, workIds, sharedSummary: sharedWorkSummary(matching) });
     }
     people.sort((a,b) => b.workIds.size - a.workIds.size || a.name.localeCompare(b.name, 'en'));
     const years = [...new Set(all.map(p => p.year).filter(y => /^\d{4}$/.test(String(y))).map(Number))].sort(yearsDescending);
@@ -117,9 +140,10 @@
       names.slice(0,3).join(', ') + '… <span>Show ' + names.length + ' listed authors</span></summary><p>' +
       byline + '</p></details>' : names.length ? '<p class="pub-authors">' + byline + '</p>' : '';
     const venue = [paper.venue, paper.type].filter(Boolean).map(html).join('<span aria-hidden="true"> · </span>');
-    const relatedUrl = safeUrl(paper.relatedSource?.url);
-    const relatedLink = relatedUrl && paper.relatedSource.label
-      ? '<p class="pub-record-note"><a href="' + relatedUrl + '">' + html(paper.relatedSource.label) + '</a></p>' : '';
+    const related = paper.relatedSource || { url: paper.conferenceUrl, label: 'Related conference paper' };
+    const relatedUrl = safeUrl(related.url);
+    const relatedLink = relatedUrl && related.label
+      ? '<p class="pub-record-note"><a href="' + relatedUrl + '">' + html(related.label) + '</a></p>' : '';
     return '<li class="pub-paper" id="entry-' + html(slug(paper.id)) + '" data-collection="' + html(paper.collection) +
       '"><div class="pub-year">' + html(paper.year) + '</div><div class="pub-citation">' +
       (collection ? '<p class="pub-origin">' + html(collectionLabel) + '</p>' : '') + '<h4>' + title + '</h4>' + authorLine + '<p class="pub-venue">' + venue + '</p>' +
@@ -163,7 +187,8 @@
   function collaborators(people) {
     if (!people.length) return '';
     const row = (p) => '<li><div><a class="pub-profile" href="' + safeUrl(p.url) + '">' + html(p.name) +
-      '</a>' + (p.affiliation ? '<small>' + html(p.affiliation) + '</small>' : '') + '</div>' +
+      '</a>' + (p.affiliation ? '<small>' + html(p.affiliation) + '</small>' : '') +
+      '<small>' + html(p.sharedSummary) + '</small></div>' +
       '<button type="button" class="pub-with-js pub-person-count" data-person="' + html(p.id) +
       '" aria-pressed="false" aria-label="' + html('Filter to ' + workCount(p.workIds.size) + ' with ' + p.name) + '">' +
       workCount(p.workIds.size) + '</button><span class="pub-without-js pub-person-count">' + workCount(p.workIds.size) + '</span></li>';
@@ -171,7 +196,7 @@
     const rest = people.slice(5).map(row).join('');
     return '<aside id="collaborators" class="pub-aside" aria-label="Collaborators"><details class="pub-panel" open><summary>' +
       '<h2>Collaborators</h2><span class="pub-caret" aria-hidden="true"></span></summary>' +
-      '<p>Selected coauthors of Mehmet Cengiz Onbaşlı. Each count is the number of distinct works naming both people across the full catalogue. A cross-listed work counts once.</p>' +
+      '<p>Shared works list both the coauthor and Mehmet Cengiz Onbaşlı. Published papers include journal articles and proceedings papers. Each work counts once.</p>' +
       '<p class="pub-with-js pub-side-hint">Open a name for their website. Select a count to see all entries for their shared works.</p>' +
       '<ul class="pub-people">' + main + '</ul>' + (rest ? '<details class="pub-more"><summary>' +
       countLabel(people.length - 5, 'more collaborator', 'more collaborators') +
@@ -187,7 +212,7 @@
       '<option value="' + html(t) + '">' + html(t) + '</option>').join('');
     return '<form class="pub-with-js pub-tools" role="search" aria-label="Publication catalogue">' +
       '<div class="pub-search-row"><label class="pub-search"><span>Search entries</span>' +
-      '<input type="search" name="q" placeholder="Title, author, or venue" autocomplete="off"></label>' +
+      '<input type="search" name="q" placeholder="Title, author, venue, DOI or arXiv ID" autocomplete="off"></label>' +
       '<label class="pub-year-filter"><span>Year</span><select name="year"><option value="">All years</option>' +
       years + '</select></label><label class="pub-type-filter"><span>Type</span><select name="type"><option value="">All types</option>' +
       types + '</select></label></div><div class="pub-subjects" role="group" aria-label="Filter by subject">' +
@@ -267,8 +292,8 @@
       root.querySelectorAll('[data-person]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.person === state.person)));
       const person = index.people.find(p => p.id === state.person);
       activePerson.hidden = !person;
-      activePerson.innerHTML = person ? '<span>Coauthor: <strong>' + html(person.name) +
-        '</strong></span><button type="button" data-clear-person>Remove</button>' : '';
+      activePerson.innerHTML = person ? '<span>Shared with <strong>' + html(person.name) +
+        '</strong> · ' + html(person.sharedSummary) + '</span><button type="button" data-clear-person>Remove</button>' : '';
 
       if (updateUrl && window.location.protocol !== 'file:') {
         const url = new URL(window.location.href);
@@ -354,9 +379,9 @@
     module.exports = { catalogue, groupResults, output, bibtex };
     if (require.main === module) {
       const fs = require('node:fs');
-      const [paperFile, profileFile] = process.argv.slice(2);
-      if (!paperFile || !profileFile) throw Error('Usage: node publications.js papers.json profiles.json');
-      const papers = JSON.parse(fs.readFileSync(paperFile, 'utf8'));
+      const [paperFile, profileFile, ...supplements] = process.argv.slice(2);
+      if (!paperFile || !profileFile) throw Error('Usage: node publications.js papers.json profiles.json [supplement.json ...]');
+      const papers = [paperFile, ...supplements].flatMap(file => JSON.parse(fs.readFileSync(file, 'utf8')));
       const profiles = JSON.parse(fs.readFileSync(profileFile, 'utf8'));
       process.stdout.write('<div id="publication-explorer">' + output(catalogue(papers, profiles)) +
         '<script type="application/json" id="kump-publication-data">' + safeDataJson({ papers, profiles }) + '</script></div>');
@@ -378,9 +403,13 @@
           if (!res.ok) throw Error('Publication data unavailable');
           return res.json();
         };
-        [papers, profiles] = await Promise.all([
-          load(root.dataset.papers || '../data/papers.json'), load(root.dataset.profiles || '../data/profiles.json')
+        const paperFiles = root.dataset.papers ? [root.dataset.papers] :
+          ['../data/papers.json', '../data/additional-papers.json', '../data/scholar-papers.json'];
+        const [sources, authors] = await Promise.all([
+          Promise.all(paperFiles.map(load)), load(root.dataset.profiles || '../data/profiles.json')
         ]);
+        papers = sources.flat();
+        profiles = authors;
       }
       const index = catalogue(papers, profiles);
       if (!root.querySelector('[data-results]')) root.innerHTML = output(index);
